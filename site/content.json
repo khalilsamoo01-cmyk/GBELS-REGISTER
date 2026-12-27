@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-27T12:09:50.211Z",
+ "publishedAt": "2026-12-27T12:11:56.611Z",
  "by": "Khalil Ahmed",
  "about": {
   "name": "Khalil Ahmed",
@@ -45,13 +45,15 @@
    "GBELS Gul Hassan Samoo": "گورنمينٽ بوائز ايليمينٽري لوئر اسڪول گل حسن سمون",
    "Words and menus": "لفظن کي تبديل ڪريو",
    "Add": "داخل ڪريو",
-   "New or current student": "نئون شاگرد"
+   "New or current student": "نئون شاگرد",
+   "Studying in the school now": "اڃان تائين اسڪول ۾ داخل ناهي ٿيو"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
    "GBELS Gul Hassan Samoo": "Government Boys Elementary Lower School Gul Hassan Samoo",
    "Words and menus": "Change the words",
-   "New or current student": "New student"
+   "New or current student": "New student",
+   "Studying in the school now": "Didn't admitted in the school yet"
   }
  },
  "menus": {
