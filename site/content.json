@@ -1,0 +1,24 @@
+{
+ "kind": "gbels-school-page",
+ "v": 1,
+ "publishedAt": "2026-12-27T07:51:45.412Z",
+ "by": "Khalil Ahmed",
+ "about": {
+  "name": "Khalil Ahmed",
+  "role": "",
+  "bio": "",
+  "photo": null
+ },
+ "links": {},
+ "theme": {
+  "color": "tile",
+  "font": "modern",
+  "mode": "auto"
+ },
+ "online": "",
+ "welcome": "",
+ "posts": [],
+ "events": [],
+ "seal": null,
+ "cover": null
+}
