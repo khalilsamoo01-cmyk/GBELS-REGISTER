@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-27T12:35:07.221Z",
+ "publishedAt": "2026-12-27T12:44:01.814Z",
  "by": "Khalil Ahmed",
  "about": {
   "name": "Khalil Ahmed",
@@ -60,7 +60,9 @@
    "without a B-Form number": "بي فارم کان بغير",
    "without a B-Form or birth certificate scan": "بي فارم يا پيدائش سرٽيفڪيٽ جي تصوير کان بغير",
    "without the father’s CNIC": "پيءُ جي شناختي ڪارڊ نمبر کان بغير",
-   "Latest records": "تازو رڪارڊ"
+   "Latest records": "تازو رڪارڊ",
+   "Father and home": "پيءُ جي معلومات",
+   "Where the student studies now": "شاگرد هاڻي ڪهڙي ڪلاس ۾ پڙهي ٿو"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -72,7 +74,9 @@
    "Full name": "Student’s Name",
    "studying now": "Students are studying now",
    "Papers still missing": "Still missing Data",
-   "without a B-Form or birth certificate scan": "without a B-Form or birth certificate picture"
+   "without a B-Form or birth certificate scan": "without a B-Form or birth certificate picture",
+   "Father and home": "Father information",
+   "Where the student studies now": "In which class does the student study now"
   }
  },
  "menus": {
