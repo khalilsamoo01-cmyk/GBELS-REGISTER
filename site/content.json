@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-27T10:30:55.034Z",
+ "publishedAt": "2026-12-27T11:55:58.992Z",
  "by": "Khalil Ahmed",
  "about": {
   "name": "Khalil Ahmed",
@@ -28,17 +28,33 @@
     "id": "e59f8be4-53fe-4275-81c9-64beb80540e8",
     "path": "gallery/small/photo-e59f8b.jpg"
    },
-   "text": ""
+   "text": "",
+   "in": ""
   }
  ],
  "files": [],
+ "folders": [],
+ "words": {
+  "sd": {
+   "UC Khaghan, Taluka Mirpur Sakro, District Thatta, Sindh": "يونين ڪائونسل کڳاڻ، تعلقو ميرپور ساڪرو، ضلعو ٺٽو، سنڌ",
+   "Khaghan": "کڳاڻ",
+   "SEMIS {0}. UC Khaghan, Taluka Mirpur Sakro, District Thatta, Sindh": "سيمس {0}، يونين ڪائونسل کڳاڻ، تعلقو ميرپور ساڪرو، ضلعو ٺٽو، سنڌ",
+   "Class II": "ٻيو ڪلاس",
+   "Migrated": "لڏي ويو"
+  },
+  "en": {}
+ },
+ "menus": {
+  "site": [],
+  "office": []
+ },
  "numbers": {
   "show": true,
   "total": 95,
   "classes": [
    32,
-   62,
-   1,
+   61,
+   2,
    0,
    0,
    0,
