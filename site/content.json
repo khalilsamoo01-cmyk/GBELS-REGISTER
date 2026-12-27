@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-27T10:14:09.066Z",
+ "publishedAt": "2026-12-27T10:29:23.355Z",
  "by": "Khalil Ahmed",
  "about": {
   "name": "Khalil Ahmed",
@@ -18,7 +18,7 @@
   "back": "things"
  },
  "online": "",
- "welcome": "",
+ "welcome": "پڙهندي سنڌ تہ وڌندي سنڌ",
  "events": [],
  "gallery": [],
  "files": [],
@@ -27,8 +27,8 @@
   "total": 95,
   "classes": [
    32,
-   63,
-   0,
+   62,
+   1,
    0,
    0,
    0,
@@ -38,7 +38,13 @@
   ],
   "at": "2026-12-27"
  },
- "seal": null,
- "cover": null,
+ "seal": {
+  "id": "40437f7f-09e7-4d77-88f7-c65229d87742",
+  "path": "site/seal-40437f.webp"
+ },
+ "cover": {
+  "id": "7b7abeda-c16d-4de4-a7da-b2a7418d8d3e",
+  "path": "site/cover-7b7abe.jpg"
+ },
  "back": null
 }
