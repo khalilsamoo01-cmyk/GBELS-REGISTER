@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-27T12:22:19.441Z",
+ "publishedAt": "2026-12-27T12:26:02.792Z",
  "by": "Khalil Ahmed",
  "about": {
   "name": "Khalil Ahmed",
@@ -53,7 +53,8 @@
    "Does not change when the student is promoted": "شاگرد جي پاس ٿيڻ تي داخلا ڪلاس نه بدلبو",
    "Address or mohalla": "مڪمل پتو",
    "Medium": "ميڊيم",
-   "Full name": "شاگرد جو نالو"
+   "Full name": "شاگرد جو نالو",
+   "studying now": "شاگرد هينئر پڙهي رهيا آهن"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -62,7 +63,8 @@
    "New or current student": "New student",
    "Studying in the school now": "Didn't admitted in the school yet",
    "Address or mohalla": "Full Address",
-   "Full name": "Student’s Name"
+   "Full name": "Student’s Name",
+   "studying now": "Students are studying now"
   }
  },
  "menus": {
