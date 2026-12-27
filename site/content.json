@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-27T12:44:47.411Z",
+ "publishedAt": "2026-12-27T13:01:27.608Z",
  "by": "Khalil Ahmed",
  "about": {
   "name": "Khalil Ahmed",
@@ -88,11 +88,11 @@
   "total": 95,
   "classes": [
    32,
-   61,
+   60,
    2,
    0,
    0,
-   0,
+   1,
    0,
    0,
    0
