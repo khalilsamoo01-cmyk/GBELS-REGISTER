@@ -1,0 +1,21 @@
+# Lets Render set up the website by itself from the GitHub repository.
+services:
+  - type: web
+    name: gbels-gul-hassan-samoo
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/start
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: MALLOC_ARENA_MAX
+        value: "2"
+      - key: OWNER_SETUP_CODE
+        sync: false
+      - key: TURSO_DATABASE_URL
+        sync: false
+      - key: TURSO_AUTH_TOKEN
+        sync: false
