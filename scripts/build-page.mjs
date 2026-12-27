@@ -43,4 +43,8 @@ const page = `<!doctype html>
 </html>
 `;
 mkdirSync(at('dist'), { recursive: true }); writeFileSync(at(name), page);
+if (!test) {
+  mkdirSync(at('docs'), { recursive: true });
+  writeFileSync(at('docs/index.html'), page);
+}
 console.log(`${name} ${(page.length / 1048576).toFixed(1)} MB`);
