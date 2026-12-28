@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:18:25.259Z",
+ "publishedAt": "2026-12-28T18:27:29.306Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -108,28 +108,84 @@
    "folder": "2026-12-04-2026",
    "images": [
     {
-     "id": "seed-post-day-1",
-     "path": "events/2026-12-04-2026/photo-01-seed-p.jpg"
+     "id": "9bfb8c3e-40fe-46fc-9746-031f015de98f",
+     "path": "events/2026-12-04-2026/photo-01-9bfb8c.jpg"
     },
     {
-     "id": "seed-post-day-2",
-     "path": "events/2026-12-04-2026/photo-02-seed-p.jpg"
+     "id": "4c547240-7ac0-49d2-a21a-0c57ceb1d49b",
+     "path": "events/2026-12-04-2026/photo-02-4c5472.jpg"
     },
     {
-     "id": "seed-post-day-3",
-     "path": "events/2026-12-04-2026/photo-03-seed-p.jpg"
+     "id": "430311af-12d0-4ddc-acea-0b39ade1a696",
+     "path": "events/2026-12-04-2026/photo-03-430311.jpg"
     },
     {
-     "id": "seed-post-day-4",
-     "path": "events/2026-12-04-2026/photo-04-seed-p.jpg"
+     "id": "61f7d61b-cd00-4608-a152-66a6dfed6e6e",
+     "path": "events/2026-12-04-2026/photo-04-61f7d6.jpg"
     },
     {
-     "id": "seed-post-day-5",
-     "path": "events/2026-12-04-2026/photo-05-seed-p.jpg"
+     "id": "bf1c2e0e-e78e-4d9a-a82c-1df3236a945e",
+     "path": "events/2026-12-04-2026/photo-05-bf1c2e.jpg"
     },
     {
-     "id": "seed-post-day-6",
-     "path": "events/2026-12-04-2026/photo-06-seed-p.jpg"
+     "id": "0daf9bb5-e34f-4ec4-9a3b-ba416a8c1bb9",
+     "path": "events/2026-12-04-2026/photo-06-0daf9b.jpg"
+    },
+    {
+     "id": "fa03a4e1-4fec-471e-b2f5-10afc46c5115",
+     "path": "events/2026-12-04-2026/photo-07-fa03a4.jpg"
+    },
+    {
+     "id": "9277d854-bfb6-4464-a023-6dc346d9f55e",
+     "path": "events/2026-12-04-2026/photo-08-9277d8.jpg"
+    },
+    {
+     "id": "200cd9cc-72a3-46c2-9154-89e2cf2661f0",
+     "path": "events/2026-12-04-2026/photo-09-200cd9.jpg"
+    },
+    {
+     "id": "3c531aaf-692b-4fe1-91ba-3aec638cf5f3",
+     "path": "events/2026-12-04-2026/photo-10-3c531a.jpg"
+    },
+    {
+     "id": "f9bd2cb7-3058-4f47-8340-1bb0e41be7e4",
+     "path": "events/2026-12-04-2026/photo-11-f9bd2c.jpg"
+    },
+    {
+     "id": "6fa21611-e9a0-4e8d-ae76-e6d4a9daf05d",
+     "path": "events/2026-12-04-2026/photo-12-6fa216.jpg"
+    },
+    {
+     "id": "0bb21af6-955a-4217-94f9-c2a6d7409dd0",
+     "path": "events/2026-12-04-2026/photo-13-0bb21a.jpg"
+    },
+    {
+     "id": "45413b08-69ec-4d0c-8130-04cd4b50c8bd",
+     "path": "events/2026-12-04-2026/photo-14-45413b.jpg"
+    },
+    {
+     "id": "788f4684-e536-4cab-aa51-a439f1984822",
+     "path": "events/2026-12-04-2026/photo-15-788f46.jpg"
+    },
+    {
+     "id": "fb15baa4-3523-4849-8031-fa01ab23525d",
+     "path": "events/2026-12-04-2026/photo-16-fb15ba.jpg"
+    },
+    {
+     "id": "e016469b-7011-4950-80ed-0d37cfb804dd",
+     "path": "events/2026-12-04-2026/photo-17-e01646.jpg"
+    },
+    {
+     "id": "58bdffcf-f38b-4daf-84b8-8b8dc61f7d35",
+     "path": "events/2026-12-04-2026/photo-18-58bdff.jpg"
+    },
+    {
+     "id": "44763937-7fd6-45db-85de-f64c1c0a902f",
+     "path": "events/2026-12-04-2026/photo-19-447639.jpg"
+    },
+    {
+     "id": "b5b4be5a-c4c5-473c-b280-620e0138c03d",
+     "path": "events/2026-12-04-2026/photo-20-b5b4be.jpg"
     }
    ]
   },
