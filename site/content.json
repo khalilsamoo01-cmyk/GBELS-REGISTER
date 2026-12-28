@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T12:25:58.510Z",
+ "publishedAt": "2026-12-28T13:38:39.991Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -29,7 +29,9 @@
   "bio": "",
   "photo": null
  },
- "links": {},
+ "links": {
+  "facebook": "https://www.facebook.com/GBPSGulHassanSamoo"
+ },
  "theme": {
   "color": "tile",
   "font": "modern",
@@ -39,8 +41,212 @@
  },
  "online": "",
  "welcome": "پڙهندي سنڌ تہ وڌندي سنڌ",
- "events": [],
+ "events": [
+  {
+   "id": "seed-event-exam",
+   "title": "ٽرمينل امتحان 2026-27",
+   "text": "اسڪول ۾ ٽرمينل امتحان 2026-27 ورتو ويو.",
+   "date": "2026-12-09",
+   "who": "all",
+   "link": "",
+   "linkText": "",
+   "folder": "2026-12-09-2026-27",
+   "images": [
+    {
+     "id": "seed-post-exam-1",
+     "path": "events/2026-12-09-2026-27/photo-01-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-exam-2",
+     "path": "events/2026-12-09-2026-27/photo-02-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-exam-3",
+     "path": "events/2026-12-09-2026-27/photo-03-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-exam-4",
+     "path": "events/2026-12-09-2026-27/photo-04-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-exam-5",
+     "path": "events/2026-12-09-2026-27/photo-05-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-exam-6",
+     "path": "events/2026-12-09-2026-27/photo-06-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-exam-7",
+     "path": "events/2026-12-09-2026-27/photo-07-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-exam-8",
+     "path": "events/2026-12-09-2026-27/photo-08-seed-p.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seed-event-day",
+   "title": "سنڌي ثقافتي ڏهاڙو 2026",
+   "text": "اسڪول ۾ سنڌي ثقافتي ڏهاڙو ملهايو ويو. شاگردن تقريرون، گيت ۽ ٽيبلو پيش ڪيا.",
+   "date": "2026-12-04",
+   "who": "all",
+   "link": "",
+   "linkText": "",
+   "folder": "2026-12-04-2026",
+   "images": [
+    {
+     "id": "seed-post-day-1",
+     "path": "events/2026-12-04-2026/photo-01-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-day-2",
+     "path": "events/2026-12-04-2026/photo-02-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-day-3",
+     "path": "events/2026-12-04-2026/photo-03-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-day-4",
+     "path": "events/2026-12-04-2026/photo-04-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-day-5",
+     "path": "events/2026-12-04-2026/photo-05-seed-p.jpg"
+    },
+    {
+     "id": "seed-post-day-6",
+     "path": "events/2026-12-04-2026/photo-06-seed-p.jpg"
+    }
+   ]
+  },
+  {
+   "id": "seed-upgrade",
+   "title": "اسڪول کي ايليمينٽري درجو مليو",
+   "text": "سنڌ حڪومت جي تعليم کاتي طرفان گورنمينٽ بوائز پرائمري اسڪول گل حسن سمون کي ايليمينٽري درجو ڏنو ويو.",
+   "date": "2026-10-31",
+   "who": "all",
+   "link": "",
+   "linkText": "",
+   "folder": "2026-10-31-event",
+   "images": []
+  }
+ ],
  "gallery": [
+  {
+   "id": "seed-exam-1",
+   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "small": null,
+   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "seed-exam-2",
+   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "small": null,
+   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "seed-exam-3",
+   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "small": null,
+   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "seed-exam-4",
+   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "small": null,
+   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "seed-exam-5",
+   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "small": null,
+   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "seed-exam-6",
+   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "small": null,
+   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "seed-exam-7",
+   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "small": null,
+   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "seed-exam-8",
+   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "small": null,
+   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "seed-day-1",
+   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
+   "small": null,
+   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
+   "in": "seed-folder-day",
+   "who": "all"
+  },
+  {
+   "id": "seed-day-2",
+   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
+   "small": null,
+   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
+   "in": "seed-folder-day",
+   "who": "all"
+  },
+  {
+   "id": "seed-day-3",
+   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
+   "small": null,
+   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
+   "in": "seed-folder-day",
+   "who": "all"
+  },
+  {
+   "id": "seed-day-4",
+   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
+   "small": null,
+   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
+   "in": "seed-folder-day",
+   "who": "all"
+  },
+  {
+   "id": "seed-day-5",
+   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
+   "small": null,
+   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
+   "in": "seed-folder-day",
+   "who": "all"
+  },
+  {
+   "id": "seed-day-6",
+   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
+   "small": null,
+   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
+   "in": "seed-folder-day",
+   "who": "all"
+  },
   {
    "id": "ca4f536c-7210-4b32-8166-83302eaf3fde",
    "path": "gallery/photo-ca4f53.jpg",
@@ -54,7 +260,20 @@
   }
  ],
  "files": [],
- "folders": [],
+ "folders": [
+  {
+   "id": "seed-folder-exam",
+   "kind": "gallery",
+   "name": "ٽرمينل امتحان 2026-27 (09-12-2026)",
+   "parent": ""
+  },
+  {
+   "id": "seed-folder-day",
+   "kind": "gallery",
+   "name": "سنڌي ثقافتي ڏهاڙو 2026 (04-12-2026)",
+   "parent": ""
+  }
+ ],
  "words": {
   "sd": {
    "UC Khaghan, Taluka Mirpur Sakro, District Thatta, Sindh": "يونين ڪائونسل کڳاڻ، تعلقو ميرپور ساڪرو، ضلعو ٺٽو، سنڌ",
