@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:38:56.920Z",
+ "publishedAt": "2026-12-28T18:40:44.022Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -302,6 +302,12 @@
    "id": "seed-folder-exam",
    "kind": "gallery",
    "name": "ٽرمينل امتحان 2026-27 (09-12-2026)",
+   "parent": ""
+  },
+  {
+   "id": "f-798c550182c5",
+   "kind": "gallery",
+   "name": "سنڌي ثقافتي ڏهاڙو 2026 (04/12/2026)",
    "parent": ""
   }
  ],
