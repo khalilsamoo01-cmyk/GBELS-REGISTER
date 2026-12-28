@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:05:01.551Z",
+ "publishedAt": "2026-12-28T18:06:30.935Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -330,7 +330,8 @@
    "Where the student studies now": "شاگرد هاڻي ڪهڙي ڪلاس ۾ پڙهي ٿو",
    "Welcome to GBELS Gul Hassan Samoo School": "اسان جي اسڪول تي ڀليڪار",
    "A government school for the children of Village Gul Hassan Samoo, from Katchi to Class VIII.": "ٻارن لاءِ هڪ ايليمينٽري اسڪول، ڪچي کان اٺين ڪلاس تائين.",
-   "New this month": "هن مهيني جا نوان داخل ٿيل"
+   "New this month": "هن مهيني جا نوان داخل ٿيل",
+   "Studying students in each class": "ڪلاس وار پڙهندڙ شاگرد"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -346,7 +347,8 @@
    "Father and home": "Father information",
    "Where the student studies now": "In which class does the student study now",
    "Welcome to GBELS Gul Hassan Samoo School": "Welcome to Our School",
-   "A government school for the children of Village Gul Hassan Samoo, from Katchi to Class VIII.": "An Elementary School for the children from Katchi to Class VIII."
+   "A government school for the children of Village Gul Hassan Samoo, from Katchi to Class VIII.": "An Elementary School for the children from Katchi to Class VIII.",
+   "Studying students in each class": "Class wise Studying students"
   }
  },
  "menus": {
