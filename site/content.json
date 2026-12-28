@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:13:31.975Z",
+ "publishedAt": "2026-12-28T18:14:10.092Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -336,7 +336,8 @@
    "Class lists": "ڪلاسن جون لسٽون",
    "Send your child’s details": "پنهنجي ٻار جي تفصيل لکي موڪليو",
    "Ask the school for it": "اسڪول کان گهُر ڪريو",
-   "Homework": "هوم ورڪ"
+   "Homework": "هوم ورڪ",
+   "Notices": "عام اطلاعون"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
