@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:27:29.306Z",
+ "publishedAt": "2026-12-28T18:31:05.619Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -45,8 +45,8 @@
  },
  "theme": {
   "color": "tile",
-  "font": "modern",
-  "mode": "light",
+  "font": "classic",
+  "mode": "auto",
   "front": "building",
   "back": "things"
  },
@@ -408,7 +408,22 @@
   "site": [],
   "office": []
  },
- "numbers": null,
+ "numbers": {
+  "show": true,
+  "total": 100,
+  "classes": [
+   29,
+   14,
+   22,
+   10,
+   9,
+   16,
+   0,
+   0,
+   0
+  ],
+  "at": "2026-12-28"
+ },
  "seal": {
   "id": "40437f7f-09e7-4d77-88f7-c65229d87742",
   "path": "site/seal-40437f.webp"
