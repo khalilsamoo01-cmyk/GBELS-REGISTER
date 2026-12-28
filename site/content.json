@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:07:18.198Z",
+ "publishedAt": "2026-12-28T18:09:12.780Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -332,7 +332,8 @@
    "A government school for the children of Village Gul Hassan Samoo, from Katchi to Class VIII.": "ٻارن لاءِ هڪ ايليمينٽري اسڪول، ڪچي کان اٺين ڪلاس تائين.",
    "New this month": "هن مهيني جا نوان داخل ٿيل",
    "Studying students in each class": "ڪلاس وار پڙهندڙ شاگرد",
-   "{0} studying students have a paper missing.": "{0} پڙهندڙ شاگردن جو ڪو دستاويز کٽي ٿو."
+   "{0} studying students have a paper missing.": "{0} پڙهندڙ شاگردن جو ڪو دستاويز کٽي ٿو.",
+   "Class lists": "ڪلاسن جون لسٽون"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
