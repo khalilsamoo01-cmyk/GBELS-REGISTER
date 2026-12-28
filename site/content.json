@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:31:05.619Z",
+ "publishedAt": "2026-12-28T18:36:27.718Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -297,35 +297,35 @@
   },
   {
    "id": "seed-day-1",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
+   "path": "gallery/photo-seed-d.jpg",
    "small": {
     "id": "seed-day-1",
-    "path": "gallery/small/2026-04-12-2026/photo-seed-d.jpg"
+    "path": "gallery/small/photo-seed-d.jpg"
    },
    "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
+   "in": "",
    "who": "all"
   },
   {
    "id": "seed-day-2",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
+   "path": "gallery/photo-seed-d.jpg",
    "small": {
     "id": "seed-day-2",
-    "path": "gallery/small/2026-04-12-2026/photo-seed-d.jpg"
+    "path": "gallery/small/photo-seed-d.jpg"
    },
    "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
+   "in": "",
    "who": "all"
   },
   {
    "id": "seed-day-4",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
+   "path": "gallery/photo-seed-d.jpg",
    "small": {
     "id": "seed-day-4",
-    "path": "gallery/small/2026-04-12-2026/photo-seed-d.jpg"
+    "path": "gallery/small/photo-seed-d.jpg"
    },
    "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
+   "in": "",
    "who": "all"
   }
  ],
@@ -335,12 +335,6 @@
    "id": "seed-folder-exam",
    "kind": "gallery",
    "name": "ٽرمينل امتحان 2026-27 (09-12-2026)",
-   "parent": ""
-  },
-  {
-   "id": "seed-folder-day",
-   "kind": "gallery",
-   "name": "سنڌي ثقافتي ڏهاڙو 2026 (04-12-2026)",
    "parent": ""
   }
  ],
