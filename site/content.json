@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:11:37.319Z",
+ "publishedAt": "2026-12-28T18:12:14.234Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -334,7 +334,8 @@
    "Studying students in each class": "ڪلاس وار پڙهندڙ شاگرد",
    "{0} studying students have a paper missing.": "{0} پڙهندڙ شاگردن جو ڪو دستاويز کٽي ٿو.",
    "Class lists": "ڪلاسن جون لسٽون",
-   "Send your child’s details": "پنهنجي ٻار جي تفصيل لکي موڪليو"
+   "Send your child’s details": "پنهنجي ٻار جي تفصيل لکي موڪليو",
+   "Ask the school for it": "اسڪول کان گهُر ڪريو"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
