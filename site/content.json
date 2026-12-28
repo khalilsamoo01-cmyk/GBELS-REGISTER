@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T14:44:53.490Z",
+ "publishedAt": "2026-12-28T14:46:59.829Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -327,7 +327,8 @@
    "without the father’s CNIC": "پيءُ جي شناختي ڪارڊ نمبر کان بغير",
    "Latest records": "تازو رڪارڊ",
    "Father and home": "پيءُ جي معلومات",
-   "Where the student studies now": "شاگرد هاڻي ڪهڙي ڪلاس ۾ پڙهي ٿو"
+   "Where the student studies now": "شاگرد هاڻي ڪهڙي ڪلاس ۾ پڙهي ٿو",
+   "Welcome to GBELS Gul Hassan Samoo School": "گورنمينٽ بوائز ايليمينٽري لوئر اسڪول گل حسن سمون ۾ ڀليڪار"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -341,7 +342,8 @@
    "Papers still missing": "Still missing Data",
    "without a B-Form or birth certificate scan": "without a B-Form or birth certificate picture",
    "Father and home": "Father information",
-   "Where the student studies now": "In which class does the student study now"
+   "Where the student studies now": "In which class does the student study now",
+   "Welcome to GBELS Gul Hassan Samoo School": "Welcome to GBELS Gul Hassan Samoo"
   }
  },
  "menus": {
