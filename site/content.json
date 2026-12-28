@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:38:09.734Z",
+ "publishedAt": "2026-12-28T18:38:56.920Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -207,17 +207,6 @@
   }
  ],
  "gallery": [
-  {
-   "id": "b855e2ab-9db5-4ffa-900a-8dc3a9f2bd86",
-   "path": "gallery/photo-b855e2.jpg",
-   "small": {
-    "id": "5e06175a-1223-434c-a83c-9b1fb3f6e2b4",
-    "path": "gallery/small/photo-5e0617.jpg"
-   },
-   "text": "",
-   "in": "",
-   "who": "all"
-  },
   {
    "id": "seed-exam-1",
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
