@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:44:05.641Z",
+ "publishedAt": "2026-12-28T20:22:05.117Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -536,7 +536,8 @@
    "Send your child’s details": "پنهنجي ٻار جي تفصيل لکي موڪليو",
    "Ask the school for it": "اسڪول کان گهُر ڪريو",
    "Homework": "هوم ورڪ",
-   "Notices": "عام اطلاعون"
+   "Notices": "عام اطلاعون",
+   "Earlier school": "اڳوڻو اسڪول"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -576,7 +577,7 @@
    0,
    0
   ],
-  "at": "2026-12-28"
+  "at": "2026-12-29"
  },
  "seal": {
   "id": "40437f7f-09e7-4d77-88f7-c65229d87742",
