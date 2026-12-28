@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T13:43:04.446Z",
+ "publishedAt": "2026-12-28T13:56:06.594Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -25,9 +25,12 @@
  "faqs": [],
  "about": {
   "name": "Khalil Ahmed",
-  "role": "",
-  "bio": "",
-  "photo": null
+  "role": "Head Master",
+  "bio": "پڙهندي سنڌ تہ وڌندي سنڌ\nڀليڪار\nهيءَ گورنمينٽ بوائز ايليمينٽري لوئر اسڪول گل حسن سمون جي آفيشل ايپليڪيشن آهي هاڻي اسڪول جي سرگرمين، شاگردن جي تعليمي رڪارڊ ۽ ضروري دستاويزن تائين آسان ۽ تيز رسائي، هاڻي هڪ ئي ڊجيٽل پليٽ فارم تي",
+  "photo": {
+   "id": "ee9bc231-40df-4020-936c-42418f0943b4",
+   "path": "site/profile-ee9bc2.jpg"
+  }
  },
  "links": {
   "facebook": "https://www.facebook.com/GBPSGulHassanSamoo"
@@ -140,7 +143,7 @@
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-1",
-    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -151,7 +154,7 @@
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-2",
-    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -162,7 +165,7 @@
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-3",
-    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -173,7 +176,7 @@
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-4",
-    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -184,7 +187,7 @@
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-5",
-    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -195,7 +198,7 @@
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-6",
-    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -206,7 +209,7 @@
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-7",
-    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -217,7 +220,7 @@
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-8",
-    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -228,7 +231,7 @@
    "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
    "small": {
     "id": "seed-day-1",
-    "path": "gallery/2026-04-12-2026/photo-seed-d.jpg"
+    "path": "gallery/small/2026-04-12-2026/photo-seed-d.jpg"
    },
    "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
    "in": "seed-folder-day",
@@ -239,7 +242,7 @@
    "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
    "small": {
     "id": "seed-day-2",
-    "path": "gallery/2026-04-12-2026/photo-seed-d.jpg"
+    "path": "gallery/small/2026-04-12-2026/photo-seed-d.jpg"
    },
    "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
    "in": "seed-folder-day",
@@ -250,7 +253,7 @@
    "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
    "small": {
     "id": "seed-day-4",
-    "path": "gallery/2026-04-12-2026/photo-seed-d.jpg"
+    "path": "gallery/small/2026-04-12-2026/photo-seed-d.jpg"
    },
    "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
    "in": "seed-folder-day",
