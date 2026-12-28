@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T18:10:27.956Z",
+ "publishedAt": "2026-12-28T18:11:37.319Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -333,7 +333,8 @@
    "New this month": "هن مهيني جا نوان داخل ٿيل",
    "Studying students in each class": "ڪلاس وار پڙهندڙ شاگرد",
    "{0} studying students have a paper missing.": "{0} پڙهندڙ شاگردن جو ڪو دستاويز کٽي ٿو.",
-   "Class lists": "ڪلاسن جون لسٽون"
+   "Class lists": "ڪلاسن جون لسٽون",
+   "Send your child’s details": "پنهنجي ٻار جي تفصيل لکي موڪليو"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -351,7 +352,8 @@
    "Welcome to GBELS Gul Hassan Samoo School": "Welcome to Our School",
    "A government school for the children of Village Gul Hassan Samoo, from Katchi to Class VIII.": "An Elementary School for the children from Katchi to Class VIII.",
    "Studying students in each class": "Class wise Studying students",
-   "{0} studying students have a paper missing.": "{0} studying students have a document missing."
+   "{0} studying students have a paper missing.": "{0} studying students have a document missing.",
+   "Send your child’s details": "Send your child’s detail"
   }
  },
  "menus": {
