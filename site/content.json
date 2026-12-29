@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-29T06:09:12.286Z",
+ "publishedAt": "2026-12-29T06:10:23.331Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -153,27 +153,27 @@
    "images": [
     {
      "id": "seed-post-day-1",
-     "path": "events/2026-12-04-2026-2/photo-01-seed-p.jpg"
+     "path": "events/2026-12-04-2026/photo-01-seed-p.jpg"
     },
     {
      "id": "seed-post-day-2",
-     "path": "events/2026-12-04-2026-2/photo-02-seed-p.jpg"
+     "path": "events/2026-12-04-2026/photo-02-seed-p.jpg"
     },
     {
      "id": "seed-post-day-3",
-     "path": "events/2026-12-04-2026-2/photo-03-seed-p.jpg"
+     "path": "events/2026-12-04-2026/photo-03-seed-p.jpg"
     },
     {
      "id": "seed-post-day-4",
-     "path": "events/2026-12-04-2026-2/photo-04-seed-p.jpg"
+     "path": "events/2026-12-04-2026/photo-04-seed-p.jpg"
     },
     {
      "id": "seed-post-day-5",
-     "path": "events/2026-12-04-2026-2/photo-05-seed-p.jpg"
+     "path": "events/2026-12-04-2026/photo-05-seed-p.jpg"
     },
     {
      "id": "seed-post-day-6",
-     "path": "events/2026-12-04-2026-2/photo-06-seed-p.jpg"
+     "path": "events/2026-12-04-2026/photo-06-seed-p.jpg"
     }
    ]
   },
