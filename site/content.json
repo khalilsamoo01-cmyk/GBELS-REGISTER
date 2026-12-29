@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-29T07:45:25.828Z",
+ "publishedAt": "2026-12-29T07:47:59.362Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -19,38 +19,27 @@
  "weather": false,
  "star": null,
  "daily": [],
- "notices": [
-  {
-   "id": "4a2598a1114d4dd9",
-   "title": "سياري جون موڪلون",
-   "text": "اطلاع نامو\nسياري جي موڪلن بابت\n\nحڪم موجب اسڪول ۾ سياري جون موڪلون 19 ڊسمبر کان 3 جنوري تائين هونديون. اسڪول 4 جنوري تي معمول موجب ٻيهر کلي ويندو.\n\nبحڪم: هيڊ ماستر\nگورنمينٽ بوائز ايليمينٽري لوئر اسڪول\nگل حسن سمون",
-   "date": "2026-12-19",
-   "who": "all"
-  }
- ],
+ "notices": [],
  "messages": [],
  "homework": [],
  "faqs": [],
  "about": {
   "name": "Khalil Ahmed",
-  "role": "Head Master",
-  "bio": "پڙهندي سنڌ تہ وڌندي سنڌ\nڀليڪار\nهيءَ گورنمينٽ بوائز ايليمينٽري لوئر اسڪول گل حسن سمون جي آفيشل ايپليڪيشن آهي هاڻي اسڪول جي سرگرمين، شاگردن جي تعليمي رڪارڊ ۽ ضروري دستاويزن تائين آسان ۽ تيز رسائي، هاڻي هڪ ئي ڊجيٽل پليٽ فارم تي",
-  "photo": {
-   "id": "d1a31aef-e97b-4a8c-9a7f-b831ed4d30ce",
-   "path": "site/profile-d1a31a.jpg"
-  }
+  "role": "",
+  "bio": "",
+  "photo": null
  },
  "links": {
   "facebook": "https://www.facebook.com/GBPSGulHassanSamoo"
  },
  "theme": {
   "color": "tile",
-  "font": "classic",
+  "font": "modern",
   "mode": "light",
   "front": "building",
   "back": "things"
  },
- "online": "https://shakeel277.github.io",
+ "online": "",
  "welcome": "پڙهندي سنڌ تہ وڌندي سنڌ",
  "events": [
   {
@@ -61,51 +50,7 @@
    "who": "all",
    "link": "",
    "linkText": "",
-   "folder": "2026-12-09-2026-27-2",
-   "images": [
-    {
-     "id": "seed-post-exam-1",
-     "path": "events/2026-12-09-2026-27/photo-01-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-exam-2",
-     "path": "events/2026-12-09-2026-27/photo-02-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-exam-3",
-     "path": "events/2026-12-09-2026-27/photo-03-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-exam-4",
-     "path": "events/2026-12-09-2026-27/photo-04-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-exam-5",
-     "path": "events/2026-12-09-2026-27/photo-05-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-exam-6",
-     "path": "events/2026-12-09-2026-27/photo-06-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-exam-7",
-     "path": "events/2026-12-09-2026-27/photo-07-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-exam-8",
-     "path": "events/2026-12-09-2026-27/photo-08-seed-p.jpg"
-    }
-   ]
-  },
-  {
-   "id": "seed-event-exam",
-   "title": "ٽرمينل امتحان 2026-27",
-   "text": "اسڪول ۾ ٽرمينل امتحان 2026-27 ورتو ويو.",
-   "date": "2026-12-09",
-   "who": "all",
-   "link": "",
-   "linkText": "",
-   "folder": "2026-12-09-2026-27-2",
+   "folder": "2026-12-09-2026-27",
    "images": [
     {
      "id": "seed-post-exam-1",
@@ -149,7 +94,7 @@
    "who": "all",
    "link": "",
    "linkText": "",
-   "folder": "2026-12-04-2026-2",
+   "folder": "2026-12-04-2026",
    "images": [
     {
      "id": "seed-post-day-1",
@@ -178,40 +123,15 @@
    ]
   },
   {
-   "id": "seed-event-day",
-   "title": "سنڌي ثقافتي ڏهاڙو 2026",
-   "text": "اسڪول ۾ سنڌي ثقافتي ڏهاڙو ملهايو ويو. شاگردن تقريرون، گيت ۽ ٽيبلو پيش ڪيا.",
-   "date": "2026-12-04",
+   "id": "seed-upgrade",
+   "title": "اسڪول کي ايليمينٽري درجو مليو",
+   "text": "سنڌ حڪومت جي تعليم کاتي طرفان گورنمينٽ بوائز پرائمري اسڪول گل حسن سمون کي ايليمينٽري درجو ڏنو ويو.",
+   "date": "2026-10-31",
    "who": "all",
    "link": "",
    "linkText": "",
-   "folder": "2026-12-04-2026-2",
-   "images": [
-    {
-     "id": "seed-post-day-1",
-     "path": "events/2026-12-04-2026/photo-01-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-day-2",
-     "path": "events/2026-12-04-2026/photo-02-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-day-3",
-     "path": "events/2026-12-04-2026/photo-03-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-day-4",
-     "path": "events/2026-12-04-2026/photo-04-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-day-5",
-     "path": "events/2026-12-04-2026/photo-05-seed-p.jpg"
-    },
-    {
-     "id": "seed-post-day-6",
-     "path": "events/2026-12-04-2026/photo-06-seed-p.jpg"
-    }
-   ]
+   "folder": "2026-10-31-event",
+   "images": []
   }
  ],
  "gallery": [
@@ -328,127 +248,6 @@
    "who": "all"
   },
   {
-   "id": "seed-exam-1",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": {
-    "id": "seed-exam-1",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
-   },
-   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
-   "in": "seed-folder-exam",
-   "who": "all"
-  },
-  {
-   "id": "seed-exam-2",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": {
-    "id": "seed-exam-2",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
-   },
-   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
-   "in": "seed-folder-exam",
-   "who": "all"
-  },
-  {
-   "id": "seed-exam-3",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": {
-    "id": "seed-exam-3",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
-   },
-   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
-   "in": "seed-folder-exam",
-   "who": "all"
-  },
-  {
-   "id": "seed-exam-4",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": {
-    "id": "seed-exam-4",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
-   },
-   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
-   "in": "seed-folder-exam",
-   "who": "all"
-  },
-  {
-   "id": "seed-exam-5",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": {
-    "id": "seed-exam-5",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
-   },
-   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
-   "in": "seed-folder-exam",
-   "who": "all"
-  },
-  {
-   "id": "seed-exam-6",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": {
-    "id": "seed-exam-6",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
-   },
-   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
-   "in": "seed-folder-exam",
-   "who": "all"
-  },
-  {
-   "id": "seed-exam-7",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": {
-    "id": "seed-exam-7",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
-   },
-   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
-   "in": "seed-folder-exam",
-   "who": "all"
-  },
-  {
-   "id": "seed-exam-8",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": {
-    "id": "seed-exam-8",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
-   },
-   "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
-   "in": "seed-folder-exam",
-   "who": "all"
-  },
-  {
-   "id": "seed-day-1",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
-   "small": {
-    "id": "seed-day-1",
-    "path": "gallery/small/2026-04-12-2026/photo-seed-d.jpg"
-   },
-   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
-   "who": "all"
-  },
-  {
-   "id": "seed-day-2",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
-   "small": {
-    "id": "seed-day-2",
-    "path": "gallery/small/2026-04-12-2026/photo-seed-d.jpg"
-   },
-   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
-   "who": "all"
-  },
-  {
-   "id": "seed-day-4",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
-   "small": {
-    "id": "seed-day-4",
-    "path": "gallery/small/2026-04-12-2026/photo-seed-d.jpg"
-   },
-   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
-   "who": "all"
-  },
-  {
    "id": "ca4f536c-7210-4b32-8166-83302eaf3fde",
    "path": "gallery/photo-ca4f53.jpg",
    "small": {
@@ -503,8 +302,7 @@
    "without the father’s CNIC": "پيءُ جي شناختي ڪارڊ نمبر کان بغير",
    "Latest records": "تازو رڪارڊ",
    "Father and home": "پيءُ جي معلومات",
-   "Where the student studies now": "شاگرد هاڻي ڪهڙي ڪلاس ۾ پڙهي ٿو",
-   "Welcome to GBELS Gul Hassan Samoo School": "اسان جي اسڪول تي ڀليڪار"
+   "Where the student studies now": "شاگرد هاڻي ڪهڙي ڪلاس ۾ پڙهي ٿو"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -518,8 +316,7 @@
    "Papers still missing": "Still missing Data",
    "without a B-Form or birth certificate scan": "without a B-Form or birth certificate picture",
    "Father and home": "Father information",
-   "Where the student studies now": "In which class does the student study now",
-   "Welcome to GBELS Gul Hassan Samoo School": "Welcome to Our School"
+   "Where the student studies now": "In which class does the student study now"
   }
  },
  "menus": {
@@ -533,29 +330,14 @@
   "conduct": []
  },
  "joining": "",
- "numbers": {
-  "show": true,
-  "total": 94,
-  "classes": [
-   29,
-   13,
-   19,
-   10,
-   9,
-   14,
-   0,
-   0,
-   0
-  ],
-  "at": "2026-12-29"
- },
+ "numbers": null,
  "seal": {
   "id": "40437f7f-09e7-4d77-88f7-c65229d87742",
   "path": "site/seal-40437f.webp"
  },
  "cover": {
-  "id": "b774f327-3f0b-42b6-8c30-9054463281c5",
-  "path": "site/cover-b774f3.jpg"
+  "id": "7b7abeda-c16d-4de4-a7da-b2a7418d8d3e",
+  "path": "site/cover-7b7abe.jpg"
  },
  "back": null
 }
