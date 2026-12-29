@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-29T03:15:17.499Z",
+ "publishedAt": "2026-12-29T03:19:33.735Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -41,7 +41,12 @@
   }
  },
  "links": {
-  "facebook": "https://www.facebook.com/GBPSGulHassanSamoo"
+  "phone": "03493846782",
+  "whatsapp": "03493846782",
+  "email": "gbelsgulhassansamoo@gmail.com",
+  "facebook": "https://www.facebook.com/GBPSGulHassanSamoo",
+  "instagram": "https://whatsapp.com/channel/0029VbESTu87YSczeOLXdQ2D",
+  "map": "https://share.google/vDEWI0Izd5DdUUkCB"
  },
  "theme": {
   "color": "tile",
