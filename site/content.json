@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-29T07:47:59.362Z",
+ "publishedAt": "2026-12-29T07:51:23.853Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -336,8 +336,8 @@
   "path": "site/seal-40437f.webp"
  },
  "cover": {
-  "id": "7b7abeda-c16d-4de4-a7da-b2a7418d8d3e",
-  "path": "site/cover-7b7abe.jpg"
+  "id": "b774f327-3f0b-42b6-8c30-9054463281c5",
+  "path": "site/cover-b774f3.jpg"
  },
  "back": null
 }
