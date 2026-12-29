@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-29T05:14:25.243Z",
+ "publishedAt": "2026-12-29T05:24:27.471Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -544,7 +544,8 @@
    "Notices": "عام اطلاعون",
    "Earlier school": "اڳوڻو اسڪول",
    "Our school in numbers": "موجودہ داخلا جي تفصيل",
-   "Facebook": "فيسبڪ پيج"
+   "Facebook": "فيسبڪ پيج",
+   "Conduct": "چال چلت ۽ اڀياس اسڪول جي ڪمن ۾"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -565,7 +566,8 @@
    "{0} studying students have a paper missing.": "{0} studying students have a document missing.",
    "Send your child’s details": "Send your child’s detail",
    "Our school in numbers": "Detail of Current Enrollments",
-   "Facebook": "Facebook Page"
+   "Facebook": "Facebook Page",
+   "Conduct": "Conduct & Character"
   }
  },
  "menus": {
