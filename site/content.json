@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-29T06:20:50.422Z",
+ "publishedAt": "2026-12-29T07:30:23.264Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -553,6 +553,13 @@
   "site": [],
   "office": []
  },
+ "lists": {
+  "status": [],
+  "religion": [],
+  "medium": [],
+  "conduct": []
+ },
+ "joining": "",
  "numbers": null,
  "seal": {
   "id": "40437f7f-09e7-4d77-88f7-c65229d87742",
