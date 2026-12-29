@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-29T06:05:50.866Z",
+ "publishedAt": "2026-12-29T06:09:12.286Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -65,35 +65,35 @@
    "images": [
     {
      "id": "seed-post-exam-1",
-     "path": "events/2026-12-09-2026-27-2/photo-01-seed-p.jpg"
+     "path": "events/2026-12-09-2026-27/photo-01-seed-p.jpg"
     },
     {
      "id": "seed-post-exam-2",
-     "path": "events/2026-12-09-2026-27-2/photo-02-seed-p.jpg"
+     "path": "events/2026-12-09-2026-27/photo-02-seed-p.jpg"
     },
     {
      "id": "seed-post-exam-3",
-     "path": "events/2026-12-09-2026-27-2/photo-03-seed-p.jpg"
+     "path": "events/2026-12-09-2026-27/photo-03-seed-p.jpg"
     },
     {
      "id": "seed-post-exam-4",
-     "path": "events/2026-12-09-2026-27-2/photo-04-seed-p.jpg"
+     "path": "events/2026-12-09-2026-27/photo-04-seed-p.jpg"
     },
     {
      "id": "seed-post-exam-5",
-     "path": "events/2026-12-09-2026-27-2/photo-05-seed-p.jpg"
+     "path": "events/2026-12-09-2026-27/photo-05-seed-p.jpg"
     },
     {
      "id": "seed-post-exam-6",
-     "path": "events/2026-12-09-2026-27-2/photo-06-seed-p.jpg"
+     "path": "events/2026-12-09-2026-27/photo-06-seed-p.jpg"
     },
     {
      "id": "seed-post-exam-7",
-     "path": "events/2026-12-09-2026-27-2/photo-07-seed-p.jpg"
+     "path": "events/2026-12-09-2026-27/photo-07-seed-p.jpg"
     },
     {
      "id": "seed-post-exam-8",
-     "path": "events/2026-12-09-2026-27-2/photo-08-seed-p.jpg"
+     "path": "events/2026-12-09-2026-27/photo-08-seed-p.jpg"
     }
    ]
   },
