@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-28T20:22:05.117Z",
+ "publishedAt": "2026-12-29T03:12:37.065Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -537,7 +537,8 @@
    "Ask the school for it": "اسڪول کان گهُر ڪريو",
    "Homework": "هوم ورڪ",
    "Notices": "عام اطلاعون",
-   "Earlier school": "اڳوڻو اسڪول"
+   "Earlier school": "اڳوڻو اسڪول",
+   "Our school in numbers": "موجودہ داخلا جي تفصيل"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -556,7 +557,8 @@
    "A government school for the children of Village Gul Hassan Samoo, from Katchi to Class VIII.": "An Elementary School for the children from Katchi to Class VIII.",
    "Studying students in each class": "Class wise Studying students",
    "{0} studying students have a paper missing.": "{0} studying students have a document missing.",
-   "Send your child’s details": "Send your child’s detail"
+   "Send your child’s details": "Send your child’s detail",
+   "Our school in numbers": "Detail of Current Enrollments"
   }
  },
  "menus": {
