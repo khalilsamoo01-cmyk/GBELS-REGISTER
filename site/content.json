@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-29T07:30:23.264Z",
+ "publishedAt": "2026-12-29T07:39:05.253Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -105,7 +105,7 @@
    "who": "all",
    "link": "",
    "linkText": "",
-   "folder": "2026-12-09-2026-27",
+   "folder": "2026-12-09-2026-27-2",
    "images": [
     {
      "id": "seed-post-exam-1",
@@ -185,7 +185,7 @@
    "who": "all",
    "link": "",
    "linkText": "",
-   "folder": "2026-12-04-2026",
+   "folder": "2026-12-04-2026-2",
    "images": [
     {
      "id": "seed-post-day-1",
@@ -232,7 +232,7 @@
    "who": "all",
    "link": "",
    "linkText": "",
-   "folder": "2026-10-31-event",
+   "folder": "2026-10-31-event-2",
    "images": [
     {
      "id": "06003767-d727-4320-a67a-9edc18f15c0b",
@@ -531,7 +531,7 @@
    "Latest records": "تازو رڪارڊ",
    "Father and home": "پيءُ جي معلومات",
    "Where the student studies now": "شاگرد هاڻي ڪهڙي ڪلاس ۾ پڙهي ٿو",
-   "Welcome to GBELS Gul Hassan Samoo School": "گورنمينٽ بوائز ايليمينٽري لوئر اسڪول گل حسن سمون ۾ ڀليڪار"
+   "Welcome to GBELS Gul Hassan Samoo School": "اسان جي اسڪول تي ڀليڪار"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -546,7 +546,7 @@
    "without a B-Form or birth certificate scan": "without a B-Form or birth certificate picture",
    "Father and home": "Father information",
    "Where the student studies now": "In which class does the student study now",
-   "Welcome to GBELS Gul Hassan Samoo School": "Welcome to GBELS Gul Hassan Samoo"
+   "Welcome to GBELS Gul Hassan Samoo School": "Welcome to Our School"
   }
  },
  "menus": {
