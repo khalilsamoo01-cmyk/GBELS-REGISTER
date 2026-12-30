@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-30T12:16:12.643Z",
+ "publishedAt": "2026-12-30T12:19:09.612Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -27,7 +27,10 @@
   "name": "Khalil Ahmed",
   "role": "Headmaster",
   "bio": "",
-  "photo": null
+  "photo": {
+   "id": "da48837d-2406-4d20-a973-c267d2b0e04c",
+   "path": "site/profile-da4883.jpg"
+  }
  },
  "links": {
   "phone": "03493846782",
