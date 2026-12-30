@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-30T13:23:30.752Z",
+ "publishedAt": "2026-12-30T13:25:41.387Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -328,14 +328,180 @@
   }
  },
  "menus": {
-  "site": [],
-  "office": []
+  "site": [
+   {
+    "id": "home",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "gallery",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "events",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "about",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   }
+  ],
+  "office": [
+   {
+    "id": "/dashboard",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/students",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/add-student",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/waiting",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/class-lists",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/results",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/cards",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/qr-codes",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/promotion",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/excel",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/school-page",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/customize",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/github",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   },
+   {
+    "id": "/administrators",
+    "to": "",
+    "hidden": false,
+    "name": {
+     "sd": "",
+     "en": ""
+    }
+   }
+  ]
  },
  "lists": {
   "status": [],
   "religion": [],
   "medium": [],
-  "conduct": []
+  "conduct": [
+   "چڱي ۽ چڱو"
+  ]
  },
  "joining": "",
  "numbers": null,
