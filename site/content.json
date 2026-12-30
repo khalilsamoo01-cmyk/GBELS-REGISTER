@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-30T10:02:18.188Z",
+ "publishedAt": "2026-12-30T10:03:24.882Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -13,23 +13,7 @@
   "photo": null
  },
  "teachers": [],
- "points": [
-  {
-   "id": "20a1d744aa4b0c58",
-   "title": "مفت سرڪاري تعليم",
-   "text": "سنڌ حڪومت جو اسڪول، ڪا في ناهي."
-  },
-  {
-   "id": "bdd70f4612d0d7ab",
-   "title": "سنڌ ٽيڪسٽ بڪ بورڊ جو نصاب",
-   "text": "ڪتاب ۽ سبق سرڪاري نصاب موجب."
-  },
-  {
-   "id": "35909f360e475d72",
-   "title": "ڳوٺ ۾ ئي اسڪول",
-   "text": "ٻار پنهنجي ڳوٺ ۾ پڙهي سگهن ٿا."
-  }
- ],
+ "points": [],
  "occasion": "",
  "quote": "",
  "weather": false,
@@ -38,39 +22,25 @@
  "notices": [],
  "messages": [],
  "homework": [],
- "faqs": [
-  {
-   "id": "1242f05ab305c0c3",
-   "q": "ٻار جي داخلا لاءِ ڇا ڪجي؟",
-   "a": "”داخلا فارم“ کولي ٻار جي ڄاڻ موڪليو. داخلا تڏهن پڪي ٿيندي جڏهن اسڪول منظور ڪري."
-  },
-  {
-   "id": "01d6c731eebdfb7c",
-   "q": "اسڪول ڇڏڻ جو سرٽيفڪيٽ ڪيئن ملندو؟",
-   "a": "”اسڪول ڇڏڻ جو سرٽيفڪيٽ“ کولي درخواست موڪليو، پوءِ اسڪول اچو."
-  }
- ],
+ "faqs": [],
  "about": {
   "name": "Khalil Ahmed",
   "role": "Headmaster",
   "bio": "",
-  "photo": {
-   "id": "0b8956d7-4dbd-43dc-a156-e41ad995f417",
-   "path": "site/profile-0b8956.jpg"
-  }
+  "photo": null
  },
  "links": {
   "phone": "03493846782",
   "whatsapp": "03493846782",
-  "email": "GBELSGulHassanSamoo@gmail.com",
+  "email": "gbelsgulhassansamoo@gmail.com",
   "facebook": "https://www.facebook.com/GBPSGulHassanSamoo"
  },
  "theme": {
-  "color": "lake",
-  "font": "classic",
+  "color": "tile",
+  "font": "modern",
   "mode": "light",
   "front": "building",
-  "back": "hills"
+  "back": "things"
  },
  "online": "",
  "welcome": "پڙهندي سنڌ تہ وڌندي سنڌ",
@@ -336,7 +306,7 @@
    "Latest records": "تازو رڪارڊ",
    "Father and home": "پيءُ جي معلومات",
    "Where the student studies now": "شاگرد هاڻي ڪهڙي ڪلاس ۾ پڙهي ٿو",
-   "Welcome to GBELS Gul Hassan Samoo School": "اسان جي اسڪول تي ڀليڪار"
+   "Welcome to GBELS Gul Hassan Samoo School": "پنهنجي اسڪول تي ڀليڪار"
   },
   "en": {
    "GBELS": "Government Boys Elementary Lower School",
@@ -365,22 +335,7 @@
   "conduct": []
  },
  "joining": "",
- "numbers": {
-  "show": true,
-  "total": 94,
-  "classes": [
-   29,
-   13,
-   19,
-   10,
-   9,
-   14,
-   0,
-   0,
-   0
-  ],
-  "at": "2026-12-30"
- },
+ "numbers": null,
  "seal": {
   "id": "40437f7f-09e7-4d77-88f7-c65229d87742",
   "path": "site/seal-40437f.webp"
