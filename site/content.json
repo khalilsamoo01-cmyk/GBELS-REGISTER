@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2026-12-29T13:23:00.410Z",
+ "publishedAt": "2026-12-30T09:56:33.404Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -13,7 +13,23 @@
   "photo": null
  },
  "teachers": [],
- "points": [],
+ "points": [
+  {
+   "id": "20a1d744aa4b0c58",
+   "title": "مفت سرڪاري تعليم",
+   "text": "سنڌ حڪومت جو اسڪول، ڪا في ناهي."
+  },
+  {
+   "id": "bdd70f4612d0d7ab",
+   "title": "سنڌ ٽيڪسٽ بڪ بورڊ جو نصاب",
+   "text": "ڪتاب ۽ سبق سرڪاري نصاب موجب."
+  },
+  {
+   "id": "35909f360e475d72",
+   "title": "ڳوٺ ۾ ئي اسڪول",
+   "text": "ٻار پنهنجي ڳوٺ ۾ پڙهي سگهن ٿا."
+  }
+ ],
  "occasion": "",
  "quote": "",
  "weather": false,
@@ -22,22 +38,39 @@
  "notices": [],
  "messages": [],
  "homework": [],
- "faqs": [],
+ "faqs": [
+  {
+   "id": "1242f05ab305c0c3",
+   "q": "ٻار جي داخلا لاءِ ڇا ڪجي؟",
+   "a": "”داخلا فارم“ کولي ٻار جي ڄاڻ موڪليو. داخلا تڏهن پڪي ٿيندي جڏهن اسڪول منظور ڪري."
+  },
+  {
+   "id": "01d6c731eebdfb7c",
+   "q": "اسڪول ڇڏڻ جو سرٽيفڪيٽ ڪيئن ملندو؟",
+   "a": "”اسڪول ڇڏڻ جو سرٽيفڪيٽ“ کولي درخواست موڪليو، پوءِ اسڪول اچو."
+  }
+ ],
  "about": {
   "name": "Khalil Ahmed",
-  "role": "",
+  "role": "Headmaster",
   "bio": "",
-  "photo": null
+  "photo": {
+   "id": "0b8956d7-4dbd-43dc-a156-e41ad995f417",
+   "path": "site/profile-0b8956.jpg"
+  }
  },
  "links": {
+  "phone": "03493846782",
+  "whatsapp": "03493846782",
+  "email": "GBELSGulHassanSamoo@gmail.com",
   "facebook": "https://www.facebook.com/GBPSGulHassanSamoo"
  },
  "theme": {
-  "color": "tile",
-  "font": "modern",
+  "color": "lake",
+  "font": "classic",
   "mode": "light",
   "front": "building",
-  "back": "things"
+  "back": "hills"
  },
  "online": "",
  "welcome": "پڙهندي سنڌ تہ وڌندي سنڌ",
@@ -332,7 +365,22 @@
   "conduct": []
  },
  "joining": "",
- "numbers": null,
+ "numbers": {
+  "show": true,
+  "total": 94,
+  "classes": [
+   29,
+   13,
+   19,
+   10,
+   9,
+   14,
+   0,
+   0,
+   0
+  ],
+  "at": "2026-12-30"
+ },
  "seal": {
   "id": "40437f7f-09e7-4d77-88f7-c65229d87742",
   "path": "site/seal-40437f.webp"
