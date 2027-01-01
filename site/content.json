@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2027-01-01T05:24:23.891Z",
+ "publishedAt": "2027-01-01T05:31:09.100Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -664,6 +664,12 @@
    "id": "f-841f59727bf0",
    "kind": "gallery",
    "name": "سنڌي ثقافتي ڏهاڙو 2026",
+   "parent": ""
+  },
+  {
+   "id": "f-4813e8974711",
+   "kind": "gallery",
+   "name": "سالياني امتحان 2025-26 جي نتيجي جي تقريب",
    "parent": ""
   }
  ],
