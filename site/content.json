@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2027-01-01T02:55:46.448Z",
+ "publishedAt": "2027-01-01T03:10:47.242Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -199,6 +199,118 @@
     {
      "id": "567f183e-2b9b-4366-a8b9-64f78412785b",
      "path": "events/2026-10-31-event/photo-01-567f18.jpg"
+    }
+   ]
+  },
+  {
+   "id": "4ad5028dd903d869",
+   "title": "سالياني امتحان 2025-26 جو نتيجو",
+   "text": "اڄ گورنمينٽ بوائز پرائمري اسڪول گل حسن سمون تي سالياني امتحان 2025-26 جو نتيجو پڌرو ڪيو ويو! جنهن ۾ شاگردن کي سندن پروگريسو ڪارڊ، فائل، ۽ حوصلا افزائي لاءِ گفٽ، ۽ اپريسيشن سرٽيفڪيٽس پڻ ڏنا ويا. ان موقعي تي استادن کي سندن شاندار ڪارڪردگي تي پڻ اپريسيشن سرٽيفڪيٽس پڻ ڏنا ويا.",
+   "date": "2026-04-06",
+   "who": "all",
+   "link": "https://web.facebook.com/share/p/1AABPvXwHu/",
+   "linkText": "ھتي ڪِلڪ ڪريو",
+   "folder": "2026-04-06-2025-26",
+   "images": [
+    {
+     "id": "967a82f4-d783-4d80-b9ad-6777b9c713ef",
+     "path": "events/2026-04-06-2025-26/photo-01-967a82.jpg"
+    },
+    {
+     "id": "2cb1d0f7-cf5a-490c-a154-d8308fc51be9",
+     "path": "events/2026-04-06-2025-26/photo-02-2cb1d0.jpg"
+    },
+    {
+     "id": "5acf4bd2-02f9-4c30-9afb-5a358221f33d",
+     "path": "events/2026-04-06-2025-26/photo-03-5acf4b.jpg"
+    },
+    {
+     "id": "4281bad8-8898-4081-af0c-232eac3de02c",
+     "path": "events/2026-04-06-2025-26/photo-04-4281ba.jpg"
+    },
+    {
+     "id": "25834e2c-4e1e-4ccf-80ca-4c2091d0ba20",
+     "path": "events/2026-04-06-2025-26/photo-05-25834e.jpg"
+    },
+    {
+     "id": "834be9f1-9ec7-4206-9f18-4e10213a7caf",
+     "path": "events/2026-04-06-2025-26/photo-06-834be9.jpg"
+    },
+    {
+     "id": "ddfd02b7-aae1-43a8-b638-7e502234c370",
+     "path": "events/2026-04-06-2025-26/photo-07-ddfd02.jpg"
+    },
+    {
+     "id": "be76a3e9-8ad2-4ebf-85e1-27888145a9df",
+     "path": "events/2026-04-06-2025-26/photo-08-be76a3.jpg"
+    },
+    {
+     "id": "70928bb3-61b2-4504-9716-ef8cd94ddfe2",
+     "path": "events/2026-04-06-2025-26/photo-09-70928b.jpg"
+    },
+    {
+     "id": "09ba17ba-6c5e-42ff-b4fd-29393c7b2c24",
+     "path": "events/2026-04-06-2025-26/photo-10-09ba17.jpg"
+    },
+    {
+     "id": "e963440e-15d0-4b6a-96ef-868ddbe89059",
+     "path": "events/2026-04-06-2025-26/photo-11-e96344.jpg"
+    },
+    {
+     "id": "64126891-d414-43bf-9692-8841634e3143",
+     "path": "events/2026-04-06-2025-26/photo-12-641268.jpg"
+    },
+    {
+     "id": "0d6dce22-5545-42d1-865a-619c5ecb732a",
+     "path": "events/2026-04-06-2025-26/photo-13-0d6dce.jpg"
+    },
+    {
+     "id": "5dfc2d1a-eb37-41e3-97bf-df5495cce6b3",
+     "path": "events/2026-04-06-2025-26/photo-14-5dfc2d.jpg"
+    },
+    {
+     "id": "7c8f7330-45b5-4c24-b2c2-2ba88be55cf1",
+     "path": "events/2026-04-06-2025-26/photo-15-7c8f73.jpg"
+    },
+    {
+     "id": "2ed3818e-cde2-431d-941d-cf213b54028b",
+     "path": "events/2026-04-06-2025-26/photo-16-2ed381.jpg"
+    },
+    {
+     "id": "331e110b-b38d-48f3-bf0f-ceb31654b34b",
+     "path": "events/2026-04-06-2025-26/photo-17-331e11.jpg"
+    },
+    {
+     "id": "fb78ed44-99ad-496b-93f5-6523ed85983b",
+     "path": "events/2026-04-06-2025-26/photo-18-fb78ed.jpg"
+    },
+    {
+     "id": "69689524-871f-4bf3-b571-f45a0e1b69a7",
+     "path": "events/2026-04-06-2025-26/photo-19-696895.jpg"
+    },
+    {
+     "id": "5fb6c967-75e5-4c45-bb64-2d141e408b4b",
+     "path": "events/2026-04-06-2025-26/photo-20-5fb6c9.jpg"
+    },
+    {
+     "id": "f4ead68a-6869-43b8-b302-37049be6ee8f",
+     "path": "events/2026-04-06-2025-26/photo-21-f4ead6.jpg"
+    },
+    {
+     "id": "907ca8d7-f9b7-4f28-b526-91474c5605fa",
+     "path": "events/2026-04-06-2025-26/photo-22-907ca8.jpg"
+    },
+    {
+     "id": "c244320b-90b7-4889-b7a0-cfac889e8951",
+     "path": "events/2026-04-06-2025-26/photo-23-c24432.jpg"
+    },
+    {
+     "id": "7f57d43d-38c5-4604-bca6-c2d2cdc785c2",
+     "path": "events/2026-04-06-2025-26/photo-24-7f57d4.jpg"
+    },
+    {
+     "id": "1314be6d-0a2b-4584-a86b-c199e558989f",
+     "path": "events/2026-04-06-2025-26/photo-25-1314be.jpg"
     }
    ]
   }
