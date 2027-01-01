@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2027-01-01T05:17:49.613Z",
+ "publishedAt": "2027-01-01T05:19:06.831Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -345,10 +345,10 @@
  "gallery": [
   {
    "id": "seed-exam-1",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "path": "gallery/2026-27/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-1",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -356,10 +356,10 @@
   },
   {
    "id": "seed-exam-2",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "path": "gallery/2026-27/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-2",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -367,10 +367,10 @@
   },
   {
    "id": "seed-exam-3",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "path": "gallery/2026-27/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-3",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -378,10 +378,10 @@
   },
   {
    "id": "seed-exam-4",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "path": "gallery/2026-27/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-4",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -389,10 +389,10 @@
   },
   {
    "id": "seed-exam-5",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "path": "gallery/2026-27/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-5",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -400,10 +400,10 @@
   },
   {
    "id": "seed-exam-6",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "path": "gallery/2026-27/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-6",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -411,10 +411,10 @@
   },
   {
    "id": "seed-exam-7",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "path": "gallery/2026-27/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-7",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -422,10 +422,10 @@
   },
   {
    "id": "seed-exam-8",
-   "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
+   "path": "gallery/2026-27/photo-seed-e.jpg",
    "small": {
     "id": "seed-exam-8",
-    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+    "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
@@ -437,7 +437,13 @@
   {
    "id": "seed-folder-exam",
    "kind": "gallery",
-   "name": "ٽرمينل امتحان 2026-27 (09-12-2026)",
+   "name": "ٽرمينل امتحان 2026-27",
+   "parent": ""
+  },
+  {
+   "id": "f-841f59727bf0",
+   "kind": "gallery",
+   "name": "سنڌي ثقافتي ڏهاڙو 2026",
    "parent": ""
   }
  ],
