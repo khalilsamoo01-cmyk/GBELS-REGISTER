@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2027-01-01T02:40:48.011Z",
+ "publishedAt": "2027-01-01T02:54:34.136Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -36,7 +36,9 @@
   "phone": "03493846782",
   "whatsapp": "03493846782",
   "email": "gbelsgulhassansamoo@gmail.com",
-  "facebook": "https://www.facebook.com/GBPSGulHassanSamoo"
+  "facebook": "https://web.facebook.com/GBELSGulHassanSamoo/",
+  "map": "https://maps.app.goo.gl/ApGtiGiazQ37Nkoq7",
+  "app": "https://gbels-gul-hassan-samoo.onrender.com/download/app.apk"
  },
  "theme": {
   "color": "tile",
@@ -45,7 +47,7 @@
   "front": "building",
   "back": "things"
  },
- "online": "",
+ "online": "https://gbels-gul-hassan-samoo.onrender.com",
  "welcome": "پڙهندي سنڌ تہ وڌندي سنڌ",
  "events": [
   {
