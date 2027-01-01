@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2027-01-01T05:35:29.076Z",
+ "publishedAt": "2027-01-01T05:36:29.669Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -343,6 +343,61 @@
   }
  ],
  "gallery": [
+  {
+   "id": "7625306a-8b06-42e8-a600-bd35e429bf5e",
+   "path": "gallery/2025-26/photo-762530.jpg",
+   "small": {
+    "id": "5d8d70e9-7294-456d-8d29-8bf5e4efda08",
+    "path": "gallery/small/2025-26/photo-5d8d70.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "6daa3fad-11c0-423f-a4e0-d2c4bdc0768d",
+   "path": "gallery/2025-26/photo-6daa3f.jpg",
+   "small": {
+    "id": "1ca12120-f403-4617-82fb-27dbb65b0d25",
+    "path": "gallery/small/2025-26/photo-1ca121.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fa0a8367-3b32-4a0b-8b2b-3b124f9faee4",
+   "path": "gallery/2025-26/photo-fa0a83.jpg",
+   "small": {
+    "id": "47fda3bf-49e1-4270-ade1-1e8dffaaffee",
+    "path": "gallery/small/2025-26/photo-47fda3.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "e31c668a-d785-4c38-8938-350bc8969ba8",
+   "path": "gallery/2025-26/photo-e31c66.jpg",
+   "small": {
+    "id": "46c75890-5927-419c-aa70-1ef9351e9037",
+    "path": "gallery/small/2025-26/photo-46c758.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "aa99c671-522f-44f5-b875-d3714d498011",
+   "path": "gallery/2025-26/photo-aa99c6.jpg",
+   "small": {
+    "id": "675b6943-65df-4176-b350-883bc7d343fe",
+    "path": "gallery/small/2025-26/photo-675b69.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
   {
    "id": "3322c0b3-d260-4628-8719-7b9b1ff76efe",
    "path": "gallery/2025-26/photo-3322c0.jpg",
