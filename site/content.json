@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2027-01-01T03:18:21.896Z",
+ "publishedAt": "2027-01-01T05:17:49.613Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -346,7 +346,10 @@
   {
    "id": "seed-exam-1",
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": null,
+   "small": {
+    "id": "seed-exam-1",
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+   },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
    "who": "all"
@@ -354,7 +357,10 @@
   {
    "id": "seed-exam-2",
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": null,
+   "small": {
+    "id": "seed-exam-2",
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+   },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
    "who": "all"
@@ -362,7 +368,10 @@
   {
    "id": "seed-exam-3",
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": null,
+   "small": {
+    "id": "seed-exam-3",
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+   },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
    "who": "all"
@@ -370,7 +379,10 @@
   {
    "id": "seed-exam-4",
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": null,
+   "small": {
+    "id": "seed-exam-4",
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+   },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
    "who": "all"
@@ -378,7 +390,10 @@
   {
    "id": "seed-exam-5",
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": null,
+   "small": {
+    "id": "seed-exam-5",
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+   },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
    "who": "all"
@@ -386,7 +401,10 @@
   {
    "id": "seed-exam-6",
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": null,
+   "small": {
+    "id": "seed-exam-6",
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+   },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
    "who": "all"
@@ -394,7 +412,10 @@
   {
    "id": "seed-exam-7",
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": null,
+   "small": {
+    "id": "seed-exam-7",
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+   },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
    "who": "all"
@@ -402,68 +423,12 @@
   {
    "id": "seed-exam-8",
    "path": "gallery/2026-27-09-12-2026/photo-seed-e.jpg",
-   "small": null,
+   "small": {
+    "id": "seed-exam-8",
+    "path": "gallery/small/2026-27-09-12-2026/photo-seed-e.jpg"
+   },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
    "in": "seed-folder-exam",
-   "who": "all"
-  },
-  {
-   "id": "seed-day-1",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
-   "small": null,
-   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
-   "who": "all"
-  },
-  {
-   "id": "seed-day-2",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
-   "small": null,
-   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
-   "who": "all"
-  },
-  {
-   "id": "seed-day-3",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
-   "small": null,
-   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
-   "who": "all"
-  },
-  {
-   "id": "seed-day-4",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
-   "small": null,
-   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
-   "who": "all"
-  },
-  {
-   "id": "seed-day-5",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
-   "small": null,
-   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
-   "who": "all"
-  },
-  {
-   "id": "seed-day-6",
-   "path": "gallery/2026-04-12-2026/photo-seed-d.jpg",
-   "small": null,
-   "text": "سنڌي ثقافتي ڏهاڙو 2026 · 04-12-2026",
-   "in": "seed-folder-day",
-   "who": "all"
-  },
-  {
-   "id": "ca4f536c-7210-4b32-8166-83302eaf3fde",
-   "path": "gallery/photo-ca4f53.jpg",
-   "small": {
-    "id": "e59f8be4-53fe-4275-81c9-64beb80540e8",
-    "path": "gallery/small/photo-e59f8b.jpg"
-   },
-   "text": "",
-   "in": "",
    "who": "all"
   }
  ],
@@ -473,12 +438,6 @@
    "id": "seed-folder-exam",
    "kind": "gallery",
    "name": "ٽرمينل امتحان 2026-27 (09-12-2026)",
-   "parent": ""
-  },
-  {
-   "id": "seed-folder-day",
-   "kind": "gallery",
-   "name": "سنڌي ثقافتي ڏهاڙو 2026 (04-12-2026)",
    "parent": ""
   }
  ],
