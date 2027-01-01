@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2027-01-01T02:27:33.016Z",
+ "publishedAt": "2027-01-01T02:38:49.220Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -95,36 +95,92 @@
   {
    "id": "seed-event-day",
    "title": "سنڌي ثقافتي ڏهاڙو 2026",
-   "text": "اسڪول ۾ سنڌي ثقافتي ڏهاڙو ملهايو ويو. شاگردن تقريرون، گيت ۽ ٽيبلو پيش ڪيا.",
+   "text": "اڄ 04/12/206 تي گورنمينٽ بوائز ايليمينٽري اسڪول گل حسن سمون تي سنڌي ثقافتي ڏهاڙو ملهايو ويو. جنهن ۾ شاگردن تقريرون، گيت، ٽيبلوز پيش ڪري سنڌي ثقافت کي اجاگر ڪيو.\nجئي سنڌ...!!\nجئي لطيف..!!\nسنڌ هڪ آهي، ۽ هميشه هڪ رهندي!!",
    "date": "2026-12-04",
    "who": "all",
-   "link": "",
-   "linkText": "",
+   "link": "https://web.facebook.com/share/p/1AXdeubqpC/",
+   "linkText": "ھتي ڪِلڪ ڪريو",
    "folder": "2026-12-04-2026",
    "images": [
     {
-     "id": "seed-post-day-1",
-     "path": "events/2026-12-04-2026/photo-01-seed-p.jpg"
+     "id": "695a9c10-97e7-4442-b4be-80ec57460641",
+     "path": "events/2026-12-04-2026/photo-01-695a9c.jpg"
     },
     {
-     "id": "seed-post-day-2",
-     "path": "events/2026-12-04-2026/photo-02-seed-p.jpg"
+     "id": "cdab156d-bdf2-4008-8ded-8631c71d25c2",
+     "path": "events/2026-12-04-2026/photo-02-cdab15.jpg"
     },
     {
-     "id": "seed-post-day-3",
-     "path": "events/2026-12-04-2026/photo-03-seed-p.jpg"
+     "id": "6333f3c3-604d-48c7-bc94-9e235e95b9d6",
+     "path": "events/2026-12-04-2026/photo-03-6333f3.jpg"
     },
     {
-     "id": "seed-post-day-4",
-     "path": "events/2026-12-04-2026/photo-04-seed-p.jpg"
+     "id": "3e67894d-253e-4cb2-b93e-c485a7292718",
+     "path": "events/2026-12-04-2026/photo-04-3e6789.jpg"
     },
     {
-     "id": "seed-post-day-5",
-     "path": "events/2026-12-04-2026/photo-05-seed-p.jpg"
+     "id": "abcbe8a0-c198-4ac6-b7f9-6453677ed8f3",
+     "path": "events/2026-12-04-2026/photo-05-abcbe8.jpg"
     },
     {
-     "id": "seed-post-day-6",
-     "path": "events/2026-12-04-2026/photo-06-seed-p.jpg"
+     "id": "458b887d-f58c-44d4-a50a-8def0586d124",
+     "path": "events/2026-12-04-2026/photo-06-458b88.jpg"
+    },
+    {
+     "id": "00b045d2-5dc4-4a31-a3ed-0be05bec51f4",
+     "path": "events/2026-12-04-2026/photo-07-00b045.jpg"
+    },
+    {
+     "id": "1b20b527-d069-4212-bd43-496a05bc2899",
+     "path": "events/2026-12-04-2026/photo-08-1b20b5.jpg"
+    },
+    {
+     "id": "b9a47cdc-fc33-41f9-8ae2-a752e737d46d",
+     "path": "events/2026-12-04-2026/photo-09-b9a47c.jpg"
+    },
+    {
+     "id": "7468af07-af2b-4e74-9cec-6078475cceb7",
+     "path": "events/2026-12-04-2026/photo-10-7468af.jpg"
+    },
+    {
+     "id": "f1bd486c-213a-4c01-b22b-de83f57e9a0b",
+     "path": "events/2026-12-04-2026/photo-11-f1bd48.jpg"
+    },
+    {
+     "id": "30f1d6d8-08b2-4725-b8dc-feb36acc8401",
+     "path": "events/2026-12-04-2026/photo-12-30f1d6.jpg"
+    },
+    {
+     "id": "cd97cb0e-6990-471b-a13d-19e3296e052f",
+     "path": "events/2026-12-04-2026/photo-13-cd97cb.jpg"
+    },
+    {
+     "id": "4b3c95ad-58ea-4a92-87c5-59531f5d454a",
+     "path": "events/2026-12-04-2026/photo-14-4b3c95.jpg"
+    },
+    {
+     "id": "6b55a1ed-d6d3-4251-8b56-e315d168af6c",
+     "path": "events/2026-12-04-2026/photo-15-6b55a1.jpg"
+    },
+    {
+     "id": "b20da31f-872b-4d79-b686-638ba6315705",
+     "path": "events/2026-12-04-2026/photo-16-b20da3.jpg"
+    },
+    {
+     "id": "71324a43-2dab-4474-834d-e3baa8feab02",
+     "path": "events/2026-12-04-2026/photo-17-71324a.jpg"
+    },
+    {
+     "id": "142d8318-7856-4e40-acc6-7874acce1080",
+     "path": "events/2026-12-04-2026/photo-18-142d83.jpg"
+    },
+    {
+     "id": "40c5016d-fa9d-4945-9a24-ef04e5a6ef81",
+     "path": "events/2026-12-04-2026/photo-19-40c501.jpg"
+    },
+    {
+     "id": "2dbfbca8-7ffc-4e0a-9839-db862e0c55fb",
+     "path": "events/2026-12-04-2026/photo-20-2dbfbc.jpg"
     }
    ]
   },
