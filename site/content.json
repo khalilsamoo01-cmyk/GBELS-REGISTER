@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2027-01-01T05:54:59.695Z",
+ "publishedAt": "2027-01-01T05:56:15.187Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -343,6 +343,116 @@
   }
  ],
  "gallery": [
+  {
+   "id": "e41fb641-3a9a-4652-b4a4-f333838601ca",
+   "path": "gallery/2025-26/photo-e41fb6.jpg",
+   "small": {
+    "id": "b9c5f909-d98a-44f0-9456-184038495246",
+    "path": "gallery/small/2025-26/photo-b9c5f9.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "932c41de-1a93-4e49-afd4-dc7b0e9f798a",
+   "path": "gallery/2025-26/photo-932c41.jpg",
+   "small": {
+    "id": "96822048-e0ab-47cb-9cc3-7fc7b87ce4d3",
+    "path": "gallery/small/2025-26/photo-968220.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "3daf414b-ef39-47d9-aa16-0cf2160260b3",
+   "path": "gallery/2025-26/photo-3daf41.jpg",
+   "small": {
+    "id": "f576fab0-ae3d-4189-84cf-998ee34fada3",
+    "path": "gallery/small/2025-26/photo-f576fa.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "630cb32c-0679-423d-ab31-c924657cf04a",
+   "path": "gallery/2025-26/photo-630cb3.jpg",
+   "small": {
+    "id": "b4e734af-2ddd-4f74-8906-e172116910ab",
+    "path": "gallery/small/2025-26/photo-b4e734.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "eddd672d-b758-4538-829c-397eb2120ddd",
+   "path": "gallery/2025-26/photo-eddd67.jpg",
+   "small": {
+    "id": "89511a6d-63e1-4b20-a91f-5fee1b16ae16",
+    "path": "gallery/small/2025-26/photo-89511a.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "f4ac5141-d46c-4390-bd49-2c98143f399e",
+   "path": "gallery/2025-26/photo-f4ac51.jpg",
+   "small": {
+    "id": "6bbfe19e-c42a-4894-84d8-8b8f072bc87b",
+    "path": "gallery/small/2025-26/photo-6bbfe1.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "e6c38e0e-1894-43a3-8759-fb657f5ac048",
+   "path": "gallery/2025-26/photo-e6c38e.jpg",
+   "small": {
+    "id": "b053e84b-bf71-4b86-bbea-97b8e8f9baf0",
+    "path": "gallery/small/2025-26/photo-b053e8.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "db9478dd-b20a-4842-9949-d91c8931a8cb",
+   "path": "gallery/2025-26/photo-db9478.jpg",
+   "small": {
+    "id": "2720142b-66f2-4611-b087-268254162e24",
+    "path": "gallery/small/2025-26/photo-272014.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "8240ecfb-a48d-483c-9f90-989531eb93ad",
+   "path": "gallery/2025-26/photo-8240ec.jpg",
+   "small": {
+    "id": "363823d8-011f-4c76-b74d-ec481379bcb5",
+    "path": "gallery/small/2025-26/photo-363823.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "d04dccb9-8dd8-4c3c-9635-15a94eb551c5",
+   "path": "gallery/2025-26/photo-d04dcc.jpg",
+   "small": {
+    "id": "abcc3394-af0b-4ff8-8b89-8253a83f3b52",
+    "path": "gallery/small/2025-26/photo-abcc33.jpg"
+   },
+   "text": "",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
   {
    "id": "70026e9a-fea1-4528-95cb-359e0ceb45f3",
    "path": "gallery/2025-26/photo-70026e.jpg",
