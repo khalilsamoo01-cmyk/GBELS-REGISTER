@@ -1,7 +1,7 @@
 {
  "kind": "gbels-school-page",
  "v": 1,
- "publishedAt": "2027-01-02T07:26:27.519Z",
+ "publishedAt": "2027-01-02T15:44:28.649Z",
  "by": "Khalil Ahmed",
  "notice": "",
  "since": "",
@@ -128,11 +128,26 @@
  "welcome": "پڙهندي سنڌ تہ وڌندي سنڌ",
  "events": [
   {
+   "id": "fb-35cd3ab2a90a794053dad463",
+   "title": "School website",
+   "text": "",
+   "date": "2026-12-30",
+   "who": "all",
+   "altTitle": "اسڪول جي ويب سائيٽ",
+   "altText": "",
+   "link": "https://gbels-gul-hassan-samoo.onrender.com/",
+   "linkText": "",
+   "folder": "2026-12-30-school-website",
+   "images": []
+  },
+  {
    "id": "seed-event-exam",
    "title": "ٽرمينل امتحان 2026-27",
-   "text": "اسڪول ۾ ٽرمينل امتحان 2026-27 ورتو ويو.",
+   "text": "Terminal Examination 2026-27 🏫",
    "date": "2026-12-09",
    "who": "all",
+   "altTitle": "Terminal examination 2026-27",
+   "altText": "ٽرمينل امتحان 2026-27 🏫",
    "link": "",
    "linkText": "",
    "folder": "2026-12-09-2026-27",
@@ -168,15 +183,29 @@
     {
      "id": "seed-post-exam-8",
      "path": "events/2026-12-09-2026-27/photo-08-seed-p.jpg"
+    },
+    {
+     "id": "fbm-4ea6b294fc9742fa2e26aa7bd2abc70a",
+     "path": "gallery/fb-6f5f7f042fddf1c14509c884/4ea6b294fc9742fa2e26.jpg"
+    },
+    {
+     "id": "fbm-a391f2632025dd9a475e9389f2c228b2",
+     "path": "gallery/fb-6f5f7f042fddf1c14509c884/a391f2632025dd9a475e.jpg"
+    },
+    {
+     "id": "fbm-1167d76b71879a92d0bce5ccad264a62",
+     "path": "gallery/fb-6f5f7f042fddf1c14509c884/1167d76b71879a92d0bc.jpg"
     }
    ]
   },
   {
    "id": "seed-event-day",
    "title": "سنڌي ثقافتي ڏهاڙو 2026",
-   "text": "اڄ 04/12/206 تي گورنمينٽ بوائز ايليمينٽري اسڪول گل حسن سمون تي سنڌي ثقافتي ڏهاڙو ملهايو ويو. جنهن ۾ شاگردن تقريرون، گيت، ٽيبلوز پيش ڪري سنڌي ثقافت کي اجاگر ڪيو.\nجئي سنڌ...!!\nجئي لطيف..!!\nسنڌ هڪ آهي، ۽ هميشه هڪ رهندي!!",
+   "text": "اڄ 04/12/206 تي گورنمينٽ بوائز ايليمينٽري اسڪول گل حسن سمون تي سنڌي ثقافتي ڏهاڙو ملهايو ويو. جنهن ۾ شاگردن تقريرون، گيت، ٽيبلوز پيش ڪري سنڌي ثقافت کي اجاگر ڪيو.\n\nجئي سنڌ...!!\nجئي لطيف..!!\nسنڌ هڪ آهي، ۽ هميشه هڪ رهندي!!",
    "date": "2026-12-04",
    "who": "all",
+   "altTitle": "Sindhi Culture Day 2026",
+   "altText": "Today, 04/12/206, Government Boys Elementary School Gul Hassan Samoo celebrated Sindhi Culture Day. Students showcased Sindhi culture through speeches, songs and tableaux.\nLong live Sindh! Long live Latif! Sindh is one and will always remain one!",
    "link": "https://web.facebook.com/share/p/1AXdeubqpC/",
    "linkText": "ھتي ڪِلڪ ڪريو",
    "folder": "2026-12-04-2026",
@@ -269,22 +298,26 @@
    "text": "اها خبر ٻڌائيندي انتهائي خوشيءَ ٿي رهي آهي تہ گورنمينٽ بوائز پرائمري اسڪول گل حسن سمون(SEMIS : 404060070) کي PDR SE&LD حڪومت سنڌ طرفان باظابطہ طور ايليمينٽري ليول تائين اپگريڊ ڪيو ويو آهي.\n\nهن اهم ڪاميابي تي اسان معزز ڳوٺاڻن، استادن، خاص طور تي FWEL ۽ Imtiaz Ahmed Memon جا تمام گهڻا ٿورائتا آهيون، جن جي سهڪار ۽ تعاون سان اهو ممڪن ٿيو.",
    "date": "2026-10-31",
    "who": "all",
+   "altTitle": "School upgraded to elementary level",
+   "altText": "We are delighted to announce that Government Boys Primary School Gul Hassan Samoo (SEMIS 404060070) has officially been upgraded to elementary level by PDR SE&LD, Government of Sindh. We thank our villagers and teachers, especially FWEL and Imtiaz Ahmed Memon, whose support and cooperation made this achievement possible.",
    "link": "",
    "linkText": "ھتي ڪِلڪ ڪريو",
    "folder": "2026-10-31-event",
    "images": [
     {
      "id": "567f183e-2b9b-4366-a8b9-64f78412785b",
-     "path": "events/2026-10-31-event/photo-01-567f18.jpg"
+     "path": "gallery/small/folder-4dc4c5/photo-01-567f18.jpg"
     }
    ]
   },
   {
    "id": "4ad5028dd903d869",
    "title": "سالياني امتحان 2025-26 جو نتيجو",
-   "text": "اڄ گورنمينٽ بوائز پرائمري اسڪول گل حسن سمون تي سالياني امتحان 2025-26 جو نتيجو پڌرو ڪيو ويو! جنهن ۾ شاگردن کي سندن پروگريسو ڪارڊ، فائل، ۽ حوصلا افزائي لاءِ گفٽ، ۽ اپريسيشن سرٽيفڪيٽس پڻ ڏنا ويا. ان موقعي تي استادن کي سندن شاندار ڪارڪردگي تي پڻ اپريسيشن سرٽيفڪيٽس پڻ ڏنا ويا.",
+   "text": "اڄ گورنمينٽ بوائز پرائمري اسڪول گل حسن سمون تي سالياني امتحان 2025-26 جو نتيجو پڌرو ڪيو ويو! 🏫",
    "date": "2026-04-06",
    "who": "all",
+   "altTitle": "Annual examination results 2025-26",
+   "altText": "Today, Government Boys Primary School Gul Hassan Samoo announced the annual examination results for 2025-26! 🏫",
    "link": "https://web.facebook.com/share/p/1AABPvXwHu/",
    "linkText": "ھتي ڪِلڪ ڪريو",
    "folder": "2026-04-06-2025-26",
@@ -388,6 +421,222 @@
     {
      "id": "1314be6d-0a2b-4584-a86b-c199e558989f",
      "path": "events/2026-04-06-2025-26/photo-25-1314be.jpg"
+    },
+    {
+     "id": "fbm-9cac5cdc0dc743bd8387351ee0132c2d",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/9cac5cdc0dc743bd8387.jpg"
+    },
+    {
+     "id": "fbm-37a72daff2f7dfe1abaf813157bcdad6",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/37a72daff2f7dfe1abaf.jpg"
+    },
+    {
+     "id": "fbm-8a486b6c3a3d4cb0d88c66eeae3e4314",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/8a486b6c3a3d4cb0d88c.jpg"
+    },
+    {
+     "id": "fbm-9952858a581507c6d2ed976fe34b439f",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/9952858a581507c6d2ed.jpg"
+    },
+    {
+     "id": "fbm-ab7672ac4b59d180d682f87b437ed0e5",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/ab7672ac4b59d180d682.jpg"
+    },
+    {
+     "id": "fbm-61c63409a6cf14d0e0e4caa0c216efe8",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/61c63409a6cf14d0e0e4.jpg"
+    },
+    {
+     "id": "fbm-005f2b95c364b81a452100b6231769f8",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/005f2b95c364b81a4521.jpg"
+    },
+    {
+     "id": "fbm-34b1a5d5299d02e06492f2e5146ef225",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/34b1a5d5299d02e06492.jpg"
+    },
+    {
+     "id": "fbm-65d0a483d64392e6ec44799bf3f1fa02",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/65d0a483d64392e6ec44.jpg"
+    },
+    {
+     "id": "fbm-c3e598953d1bf57d0725e863b5f8a79b",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/c3e598953d1bf57d0725.jpg"
+    },
+    {
+     "id": "fbm-29dd8451b809011bda430668946caf88",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/29dd8451b809011bda43.jpg"
+    },
+    {
+     "id": "fbm-fcdfbe6b04f891ea14005b8590f3699f",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/fcdfbe6b04f891ea1400.jpg"
+    },
+    {
+     "id": "fbm-70b906250b4052af258e61e3876e5769",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/70b906250b4052af258e.jpg"
+    },
+    {
+     "id": "fbm-b325269d368d3899f88baf3351d809a2",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/b325269d368d3899f88b.jpg"
+    },
+    {
+     "id": "fbm-5013e6db72b8446856e8287687a303ad",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/5013e6db72b8446856e8.jpg"
+    },
+    {
+     "id": "fbm-12c90e89f40bfdc947430545ed86c22f",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/12c90e89f40bfdc94743.jpg"
+    },
+    {
+     "id": "fbm-7181f01827e0a76287be4eb01143c85b",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/7181f01827e0a76287be.jpg"
+    },
+    {
+     "id": "fbm-2112fcfa5092088a809f6daeb892182d",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/2112fcfa5092088a809f.jpg"
+    },
+    {
+     "id": "fbm-0e98b5e8e32ac0bc210c81bbdf428e13",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/0e98b5e8e32ac0bc210c.jpg"
+    },
+    {
+     "id": "fbm-caeabba155502d4f9004b7a0e7bd81f4",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/caeabba155502d4f9004.jpg"
+    },
+    {
+     "id": "fbm-061d63e36f81669e2d9139c7c975cb50",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/061d63e36f81669e2d91.jpg"
+    },
+    {
+     "id": "fbm-7b347b862a7456b8259b6cec9b6abf0d",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/7b347b862a7456b8259b.jpg"
+    },
+    {
+     "id": "fbm-44c850b663ab1bba9ad2fa5508cc08a8",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/44c850b663ab1bba9ad2.jpg"
+    },
+    {
+     "id": "fbm-a1e7980e5a8ee1623fee54e24fdc4677",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/a1e7980e5a8ee1623fee.jpg"
+    },
+    {
+     "id": "fbm-06aefac0aa7ee35fcb897eb0b2c9abfa",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/06aefac0aa7ee35fcb89.jpg"
+    },
+    {
+     "id": "fbm-508a8ebf68e6a6355d8671ee44739b7e",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/508a8ebf68e6a6355d86.jpg"
+    },
+    {
+     "id": "fbm-06eb1e90fad636544ea60ba3146e4350",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/06eb1e90fad636544ea6.jpg"
+    },
+    {
+     "id": "fbm-34846141243596fceba869bdb441ff4e",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/34846141243596fceba8.jpg"
+    },
+    {
+     "id": "fbm-21267698ceaec8bf7bcafd4e006adcec",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/21267698ceaec8bf7bca.jpg"
+    },
+    {
+     "id": "fbm-51a5f388425d0f5ccf3c25b2252ead83",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/51a5f388425d0f5ccf3c.jpg"
+    },
+    {
+     "id": "fbm-b847cf6b6ecc19bd06385caf9f7cd18f",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/b847cf6b6ecc19bd0638.jpg"
+    },
+    {
+     "id": "fbm-a1fa97dab4fd3fe54b361d9177d482ec",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/a1fa97dab4fd3fe54b36.jpg"
+    },
+    {
+     "id": "fbm-a1e741b0a8f91d470551db2813d99673",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/a1e741b0a8f91d470551.jpg"
+    },
+    {
+     "id": "fbm-0983c4ea0f3a5443be060a475cfe214e",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/0983c4ea0f3a5443be06.jpg"
+    },
+    {
+     "id": "fbm-a3ae2251cc2cd08006fee68ec8af7a0d",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/a3ae2251cc2cd08006fe.jpg"
+    },
+    {
+     "id": "fbm-773853f5306ac40442e50eb7167e3234",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/773853f5306ac40442e5.jpg"
+    },
+    {
+     "id": "fbm-fbb05d5059d03917c5dd757c7b2557c7",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/fbb05d5059d03917c5dd.jpg"
+    },
+    {
+     "id": "fbm-df1b3bbff052f5b20da39cf3f3f6f7a4",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/df1b3bbff052f5b20da3.jpg"
+    },
+    {
+     "id": "fbm-947d9c9a96822b2adafc2ae31f1347e7",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/947d9c9a96822b2adafc.jpg"
+    },
+    {
+     "id": "fbm-06c1047b3e7cb6d5ac651afa4f751577",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/06c1047b3e7cb6d5ac65.jpg"
+    },
+    {
+     "id": "fbm-8f164b16e0ab7b8b678b5eff26517a3c",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/8f164b16e0ab7b8b678b.jpg"
+    },
+    {
+     "id": "fbm-8cfc8efe3fc7d03fd0012945ed6b082e",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/8cfc8efe3fc7d03fd001.jpg"
+    },
+    {
+     "id": "fbm-4bd559354f590827265b1316066b6366",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/4bd559354f590827265b.jpg"
+    },
+    {
+     "id": "fbm-0f9cac9743a668c630192511edd11fd9",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/0f9cac9743a668c63019.jpg"
+    },
+    {
+     "id": "fbm-feb7b48efad38a061b9c35014b92fbf9",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/feb7b48efad38a061b9c.jpg"
+    },
+    {
+     "id": "fbm-b3258fb68e0125136b07eb45b16856fe",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/b3258fb68e0125136b07.jpg"
+    },
+    {
+     "id": "fbm-e464c96a8b4ce6645f63929ae05245b1",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/e464c96a8b4ce6645f63.jpg"
+    },
+    {
+     "id": "fbm-f33053a4eac577279f202f25e93ec5df",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/f33053a4eac577279f20.jpg"
+    },
+    {
+     "id": "fbm-f2ecd3558f74af24db04892332e4fbcb",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/f2ecd3558f74af24db04.jpg"
+    },
+    {
+     "id": "fbm-be55868d00f16e2e8f340804be4d6ae8",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/be55868d00f16e2e8f34.jpg"
+    },
+    {
+     "id": "fbm-506d83c69dd1b7e608e244dc94d99533",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/506d83c69dd1b7e608e2.jpg"
+    },
+    {
+     "id": "fbm-5c78a0fe966a508244fef3e37879c429",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/5c78a0fe966a508244fe.jpg"
+    },
+    {
+     "id": "fbm-8accac3af42ce138f319438f2c3c967d",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/8accac3af42ce138f319.jpg"
+    },
+    {
+     "id": "fbm-1c5ae8270b2da5e65c81effd1f9099b6",
+     "path": "gallery/fb-93e2f167a23e26dc053b1005/1c5ae8270b2da5e65c81.jpg"
     }
    ]
   }
@@ -396,584 +645,1444 @@
   {
    "id": "e41fb641-3a9a-4652-b4a4-f333838601ca",
    "path": "gallery/2025-26/photo-e41fb6.jpg",
+   "sourceKey": "",
    "small": {
     "id": "b9c5f909-d98a-44f0-9456-184038495246",
     "path": "gallery/small/2025-26/photo-b9c5f9.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "932c41de-1a93-4e49-afd4-dc7b0e9f798a",
    "path": "gallery/2025-26/photo-932c41.jpg",
+   "sourceKey": "",
    "small": {
     "id": "96822048-e0ab-47cb-9cc3-7fc7b87ce4d3",
     "path": "gallery/small/2025-26/photo-968220.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "3daf414b-ef39-47d9-aa16-0cf2160260b3",
    "path": "gallery/2025-26/photo-3daf41.jpg",
+   "sourceKey": "",
    "small": {
     "id": "f576fab0-ae3d-4189-84cf-998ee34fada3",
     "path": "gallery/small/2025-26/photo-f576fa.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "630cb32c-0679-423d-ab31-c924657cf04a",
    "path": "gallery/2025-26/photo-630cb3.jpg",
+   "sourceKey": "",
    "small": {
     "id": "b4e734af-2ddd-4f74-8906-e172116910ab",
     "path": "gallery/small/2025-26/photo-b4e734.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "eddd672d-b758-4538-829c-397eb2120ddd",
    "path": "gallery/2025-26/photo-eddd67.jpg",
+   "sourceKey": "",
    "small": {
     "id": "89511a6d-63e1-4b20-a91f-5fee1b16ae16",
     "path": "gallery/small/2025-26/photo-89511a.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "f4ac5141-d46c-4390-bd49-2c98143f399e",
    "path": "gallery/2025-26/photo-f4ac51.jpg",
+   "sourceKey": "",
    "small": {
     "id": "6bbfe19e-c42a-4894-84d8-8b8f072bc87b",
     "path": "gallery/small/2025-26/photo-6bbfe1.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "e6c38e0e-1894-43a3-8759-fb657f5ac048",
    "path": "gallery/2025-26/photo-e6c38e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "b053e84b-bf71-4b86-bbea-97b8e8f9baf0",
     "path": "gallery/small/2025-26/photo-b053e8.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "db9478dd-b20a-4842-9949-d91c8931a8cb",
    "path": "gallery/2025-26/photo-db9478.jpg",
+   "sourceKey": "",
    "small": {
     "id": "2720142b-66f2-4611-b087-268254162e24",
     "path": "gallery/small/2025-26/photo-272014.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "8240ecfb-a48d-483c-9f90-989531eb93ad",
    "path": "gallery/2025-26/photo-8240ec.jpg",
+   "sourceKey": "",
    "small": {
     "id": "363823d8-011f-4c76-b74d-ec481379bcb5",
     "path": "gallery/small/2025-26/photo-363823.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "d04dccb9-8dd8-4c3c-9635-15a94eb551c5",
    "path": "gallery/2025-26/photo-d04dcc.jpg",
+   "sourceKey": "",
    "small": {
     "id": "abcc3394-af0b-4ff8-8b89-8253a83f3b52",
     "path": "gallery/small/2025-26/photo-abcc33.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "70026e9a-fea1-4528-95cb-359e0ceb45f3",
    "path": "gallery/2025-26/photo-70026e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "3916e166-a96b-4dc9-a7ac-a371f08782d0",
     "path": "gallery/small/2025-26/photo-3916e1.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "15ade134-89aa-4c84-932e-61b8f5a2bae4",
    "path": "gallery/2025-26/photo-15ade1.jpg",
+   "sourceKey": "",
    "small": {
     "id": "39525eb3-70ad-446c-9a42-e60c1d0f76d5",
     "path": "gallery/small/2025-26/photo-39525e.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "2d210296-d16f-49ce-bb8c-6fa84e249aab",
    "path": "gallery/2025-26/photo-2d2102.jpg",
+   "sourceKey": "",
    "small": {
     "id": "3e4fa67a-6fc4-4d0a-a690-0e6b9e9a9326",
     "path": "gallery/small/2025-26/photo-3e4fa6.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "2b023efe-0787-4d45-bd08-b20f20317ffd",
    "path": "gallery/2025-26/photo-2b023e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "b1c623d0-dec0-44b5-801d-7f6f276c402e",
     "path": "gallery/small/2025-26/photo-b1c623.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "88f38a3f-5747-4c23-8cb0-5f5a1e8cc2c7",
    "path": "gallery/2025-26/photo-88f38a.jpg",
+   "sourceKey": "",
    "small": {
     "id": "9bc29aac-e4d5-405d-b791-56235db617ba",
     "path": "gallery/small/2025-26/photo-9bc29a.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "bb476f9c-33d0-4d47-bd90-2e7266e3df33",
    "path": "gallery/2025-26/photo-bb476f.jpg",
+   "sourceKey": "",
    "small": {
     "id": "9697d351-2767-4f09-b72c-d34c4aa80cb0",
     "path": "gallery/small/2025-26/photo-9697d3.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "d74a6399-4224-4310-ba7a-9390040850f8",
    "path": "gallery/2025-26/photo-d74a63.jpg",
+   "sourceKey": "",
    "small": {
     "id": "7e2e86ea-9da6-44a0-971b-5242eff054ea",
     "path": "gallery/small/2025-26/photo-7e2e86.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "4fad8a7c-2303-4f71-81af-70b8ce945f4b",
    "path": "gallery/2025-26/photo-4fad8a.jpg",
+   "sourceKey": "",
    "small": {
     "id": "e6a01856-9a18-4271-a8d7-8260bcc6824d",
     "path": "gallery/small/2025-26/photo-e6a018.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "0ef60180-caf3-4a40-9b73-f1caa4027830",
    "path": "gallery/2025-26/photo-0ef601.jpg",
+   "sourceKey": "",
    "small": {
     "id": "513d14a6-162b-4944-a229-a72d12c92be8",
     "path": "gallery/small/2025-26/photo-513d14.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "9e1515aa-fc0b-4d28-956c-6414c102f133",
    "path": "gallery/2025-26/photo-9e1515.jpg",
+   "sourceKey": "",
    "small": {
     "id": "69ec37df-b35e-48aa-858d-c9edf277b27b",
     "path": "gallery/small/2025-26/photo-69ec37.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "3322c0b3-d260-4628-8719-7b9b1ff76efe",
    "path": "gallery/2025-26/photo-3322c0.jpg",
+   "sourceKey": "",
    "small": {
     "id": "3b2645a5-876e-454f-a303-fda8e50642a4",
     "path": "gallery/small/2025-26/photo-3b2645.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "bba17290-1b67-4f81-b785-9101315ccc29",
    "path": "gallery/2025-26/photo-bba172.jpg",
+   "sourceKey": "",
    "small": {
     "id": "c7995619-e066-4d59-b0b0-f759c76276c0",
     "path": "gallery/small/2025-26/photo-c79956.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "1e8aaa56-2747-41c5-a8b1-ca374eb0f661",
    "path": "gallery/2025-26/photo-1e8aaa.jpg",
+   "sourceKey": "",
    "small": {
     "id": "817b304a-08cb-417b-9e21-ea928fbe10c9",
     "path": "gallery/small/2025-26/photo-817b30.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "93c9c0df-8aaa-4817-8578-cbe35f36dbe6",
    "path": "gallery/2025-26/photo-93c9c0.jpg",
+   "sourceKey": "",
    "small": {
     "id": "a3b19ac9-63af-48b1-873d-ab44966f1652",
     "path": "gallery/small/2025-26/photo-a3b19a.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "6089101a-a7ef-41ae-9080-002618ea16a9",
    "path": "gallery/2025-26/photo-608910.jpg",
+   "sourceKey": "",
    "small": {
     "id": "4883b236-47a9-4802-944c-91dd0de00c98",
     "path": "gallery/small/2025-26/photo-4883b2.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-4813e8974711",
    "who": "all"
   },
   {
    "id": "49b7a315-b9a2-4e15-9639-0ddd85b7a098",
    "path": "gallery/2026/photo-49b7a3.jpg",
+   "sourceKey": "",
    "small": {
     "id": "34330aa8-cb31-4b25-99d4-6c28c7bd5ccf",
     "path": "gallery/small/2026/photo-34330a.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "5fe2ed98-80b9-4901-9a7f-3515167fabbb",
    "path": "gallery/2026/photo-5fe2ed.jpg",
+   "sourceKey": "",
    "small": {
     "id": "59237f97-2222-4d0d-bb42-1508b789823a",
     "path": "gallery/small/2026/photo-59237f.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "d2c20f64-f276-438b-97da-2a5880031b9b",
    "path": "gallery/2026/photo-d2c20f.jpg",
+   "sourceKey": "",
    "small": {
     "id": "a6b59d45-2baa-46f7-b254-6447841dd3f0",
     "path": "gallery/small/2026/photo-a6b59d.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "3c379cbf-29f6-4fee-8d05-95c836126c1b",
    "path": "gallery/2026/photo-3c379c.jpg",
+   "sourceKey": "",
    "small": {
     "id": "2ef2f5f9-c5d3-4e79-b201-ad20ff03ddf1",
     "path": "gallery/small/2026/photo-2ef2f5.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "745b9677-b3e2-4176-91c8-78095c2bf615",
    "path": "gallery/2026/photo-745b96.jpg",
+   "sourceKey": "",
    "small": {
     "id": "b5c6b1eb-29d6-45b7-8330-88213927ca53",
     "path": "gallery/small/2026/photo-b5c6b1.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "3fb5d496-b364-4ced-a430-5d7e35b3b788",
    "path": "gallery/2026/photo-3fb5d4.jpg",
+   "sourceKey": "",
    "small": {
     "id": "dbc85b4e-f371-4649-9864-2d0510bc7be8",
     "path": "gallery/small/2026/photo-dbc85b.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "7be2818f-3be4-4806-a353-3f6743117738",
    "path": "gallery/2026/photo-7be281.jpg",
+   "sourceKey": "",
    "small": {
     "id": "8cc819f4-2206-468a-ad13-b51aa8f2c801",
     "path": "gallery/small/2026/photo-8cc819.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "67b73d39-f824-47a7-a5e5-7582dde77bda",
    "path": "gallery/2026/photo-67b73d.jpg",
+   "sourceKey": "",
    "small": {
     "id": "b0e5cacd-b20c-437e-9ac3-6f43da2d5318",
     "path": "gallery/small/2026/photo-b0e5ca.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "091b633e-06a7-4f88-b41e-69750297a849",
    "path": "gallery/2026/photo-091b63.jpg",
+   "sourceKey": "",
    "small": {
     "id": "4a1a07c7-9849-4fcf-9042-7cf7aa61a8af",
     "path": "gallery/small/2026/photo-4a1a07.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "a09f873c-4ea0-48b0-9eff-94ca2731c639",
    "path": "gallery/2026/photo-a09f87.jpg",
+   "sourceKey": "",
    "small": {
     "id": "983776dd-9bcf-4185-8caf-aa7b4ab76640",
     "path": "gallery/small/2026/photo-983776.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "5fb51f53-0bd9-4aa8-89fa-960f835a020c",
    "path": "gallery/2026/photo-5fb51f.jpg",
+   "sourceKey": "",
    "small": {
     "id": "8d710e37-31f3-45ac-b083-0de2916f1968",
     "path": "gallery/small/2026/photo-8d710e.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "3126d200-ce9f-41a2-9c64-6a7f285467f8",
    "path": "gallery/2026/photo-3126d2.jpg",
+   "sourceKey": "",
    "small": {
     "id": "346467c1-08c4-4c13-9151-7318f472bd58",
     "path": "gallery/small/2026/photo-346467.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "832c8e39-efb5-4669-a727-c1bdb220d4fa",
    "path": "gallery/2026/photo-832c8e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "724cd35c-82b8-4906-9637-144f530aa262",
     "path": "gallery/small/2026/photo-724cd3.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "036d5952-50a1-47c8-b7ad-e8645707ec7e",
    "path": "gallery/2026/photo-036d59.jpg",
+   "sourceKey": "",
    "small": {
     "id": "39f87dba-5cce-4d78-afa6-059702a33626",
     "path": "gallery/small/2026/photo-39f87d.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "fc48d609-2abe-4784-ae36-17b770d08c53",
    "path": "gallery/2026/photo-fc48d6.jpg",
+   "sourceKey": "",
    "small": {
     "id": "13ed6075-12fb-4ee1-8491-26f4756959b5",
     "path": "gallery/small/2026/photo-13ed60.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "f06a376b-4fb9-4080-a94c-1278c171ad16",
    "path": "gallery/2026/photo-f06a37.jpg",
+   "sourceKey": "",
    "small": {
     "id": "eb8b9b7c-65cc-4c31-b4f4-7f5c6e1a817a",
     "path": "gallery/small/2026/photo-eb8b9b.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "7a801255-1d0c-4198-b688-3cd18722cf34",
    "path": "gallery/2026/photo-7a8012.jpg",
+   "sourceKey": "",
    "small": {
     "id": "6ea83e2e-b30a-4c3e-a4fc-7f661e9b79a2",
     "path": "gallery/small/2026/photo-6ea83e.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "0f0dbfd4-d8bc-4b8c-b569-abc24cf21052",
    "path": "gallery/2026/photo-0f0dbf.jpg",
+   "sourceKey": "",
    "small": {
     "id": "d3d3eb2f-62bf-4c0f-94e2-6b50d571cad5",
     "path": "gallery/small/2026/photo-d3d3eb.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "05f7c233-ed78-4770-b0a9-e235524c961b",
    "path": "gallery/2026/photo-05f7c2.jpg",
+   "sourceKey": "",
    "small": {
     "id": "262156d1-a39f-46d1-b4e9-5deba530de90",
     "path": "gallery/small/2026/photo-262156.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "f89d10c2-82d5-4043-ba66-4a98b9959928",
    "path": "gallery/2026/photo-f89d10.jpg",
+   "sourceKey": "",
    "small": {
     "id": "6f07e2cc-9c2a-42fd-80b0-c36cbec6066f",
     "path": "gallery/small/2026/photo-6f07e2.jpg"
    },
    "text": "",
+   "altText": "",
    "in": "f-841f59727bf0",
    "who": "all"
   },
   {
    "id": "seed-exam-1",
    "path": "gallery/2026-27/photo-seed-e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "seed-exam-1",
     "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "altText": "",
    "in": "seed-folder-exam",
    "who": "all"
   },
   {
    "id": "seed-exam-2",
    "path": "gallery/2026-27/photo-seed-e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "seed-exam-2",
     "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "altText": "",
    "in": "seed-folder-exam",
    "who": "all"
   },
   {
    "id": "seed-exam-3",
    "path": "gallery/2026-27/photo-seed-e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "seed-exam-3",
     "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "altText": "",
    "in": "seed-folder-exam",
    "who": "all"
   },
   {
    "id": "seed-exam-4",
    "path": "gallery/2026-27/photo-seed-e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "seed-exam-4",
     "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "altText": "",
    "in": "seed-folder-exam",
    "who": "all"
   },
   {
    "id": "seed-exam-5",
    "path": "gallery/2026-27/photo-seed-e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "seed-exam-5",
     "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "altText": "",
    "in": "seed-folder-exam",
    "who": "all"
   },
   {
    "id": "seed-exam-6",
    "path": "gallery/2026-27/photo-seed-e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "seed-exam-6",
     "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "altText": "",
    "in": "seed-folder-exam",
    "who": "all"
   },
   {
    "id": "seed-exam-7",
    "path": "gallery/2026-27/photo-seed-e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "seed-exam-7",
     "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "altText": "",
    "in": "seed-folder-exam",
    "who": "all"
   },
   {
    "id": "seed-exam-8",
    "path": "gallery/2026-27/photo-seed-e.jpg",
+   "sourceKey": "",
    "small": {
     "id": "seed-exam-8",
     "path": "gallery/small/2026-27/photo-seed-e.jpg"
    },
    "text": "ٽرمينل امتحان 2026-27 · 09-12-2026",
+   "altText": "",
    "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "fbm-4ea6b294fc9742fa2e26aa7bd2abc70a",
+   "path": "gallery/fb-6f5f7f042fddf1c14509c884/4ea6b294fc9742fa2e26.jpg",
+   "sourceKey": "4ea6b294fc9742fa2e26aa7bd2abc70aa2b6e0fb4d1f03931be5d5f5d3613535",
+   "small": {
+    "id": "fbs-4ea6b294fc9742fa2e26aa7bd2abc70a",
+    "path": "gallery/fb-6f5f7f042fddf1c14509c884/4ea6b294fc9742fa2e26-s.jpg"
+   },
+   "text": "ٽرمينل امتحان 2026-27",
+   "altText": "Terminal examination 2026-27",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "fbm-a391f2632025dd9a475e9389f2c228b2",
+   "path": "gallery/fb-6f5f7f042fddf1c14509c884/a391f2632025dd9a475e.jpg",
+   "sourceKey": "a391f2632025dd9a475e9389f2c228b20d858e1c868feb95208285e7282bb53d",
+   "small": {
+    "id": "fbs-a391f2632025dd9a475e9389f2c228b2",
+    "path": "gallery/fb-6f5f7f042fddf1c14509c884/a391f2632025dd9a475e-s.jpg"
+   },
+   "text": "ٽرمينل امتحان 2026-27",
+   "altText": "Terminal examination 2026-27",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "fbm-1167d76b71879a92d0bce5ccad264a62",
+   "path": "gallery/fb-6f5f7f042fddf1c14509c884/1167d76b71879a92d0bc.jpg",
+   "sourceKey": "1167d76b71879a92d0bce5ccad264a624cb095cd80ecf23e67a5ef43a6feab2d",
+   "small": {
+    "id": "fbs-1167d76b71879a92d0bce5ccad264a62",
+    "path": "gallery/fb-6f5f7f042fddf1c14509c884/1167d76b71879a92d0bc-s.jpg"
+   },
+   "text": "ٽرمينل امتحان 2026-27",
+   "altText": "Terminal examination 2026-27",
+   "in": "seed-folder-exam",
+   "who": "all"
+  },
+  {
+   "id": "567f183e-2b9b-4366-a8b9-64f78412785b",
+   "path": "gallery/folder-4dc4c5/photo-01-567f18.jpg",
+   "sourceKey": "",
+   "small": {
+    "id": "567f183e-2b9b-4366-a8b9-64f78412785b",
+    "path": "gallery/small/folder-4dc4c5/photo-01-567f18.jpg"
+   },
+   "text": "اسڪول کي ايليمينٽري درجو مليو",
+   "altText": "School upgraded to elementary level",
+   "in": "fb-b4de1b8469051aa7f64dc4c5",
+   "who": "all"
+  },
+  {
+   "id": "fbm-9cac5cdc0dc743bd8387351ee0132c2d",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/9cac5cdc0dc743bd8387.jpg",
+   "sourceKey": "9cac5cdc0dc743bd8387351ee0132c2d7bce53d0f386082a86f715f837492a44",
+   "small": {
+    "id": "fbs-9cac5cdc0dc743bd8387351ee0132c2d",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/9cac5cdc0dc743bd8387-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-37a72daff2f7dfe1abaf813157bcdad6",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/37a72daff2f7dfe1abaf.jpg",
+   "sourceKey": "37a72daff2f7dfe1abaf813157bcdad6695b25775b0fb2fb1ca090a3f12438d2",
+   "small": {
+    "id": "fbs-37a72daff2f7dfe1abaf813157bcdad6",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/37a72daff2f7dfe1abaf-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-8a486b6c3a3d4cb0d88c66eeae3e4314",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/8a486b6c3a3d4cb0d88c.jpg",
+   "sourceKey": "8a486b6c3a3d4cb0d88c66eeae3e43145a15422551ef03e6112d8c1b2a745d69",
+   "small": {
+    "id": "fbs-8a486b6c3a3d4cb0d88c66eeae3e4314",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/8a486b6c3a3d4cb0d88c-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-9952858a581507c6d2ed976fe34b439f",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/9952858a581507c6d2ed.jpg",
+   "sourceKey": "9952858a581507c6d2ed976fe34b439f8f7ff13d56b90178cd2a4655441d4e87",
+   "small": {
+    "id": "fbs-9952858a581507c6d2ed976fe34b439f",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/9952858a581507c6d2ed-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-ab7672ac4b59d180d682f87b437ed0e5",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/ab7672ac4b59d180d682.jpg",
+   "sourceKey": "ab7672ac4b59d180d682f87b437ed0e5f291e7f903740647ba824cdb73959ed0",
+   "small": {
+    "id": "fbs-ab7672ac4b59d180d682f87b437ed0e5",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/ab7672ac4b59d180d682-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-61c63409a6cf14d0e0e4caa0c216efe8",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/61c63409a6cf14d0e0e4.jpg",
+   "sourceKey": "61c63409a6cf14d0e0e4caa0c216efe84ed86a82e65fbd5268324d0c35fd90ac",
+   "small": {
+    "id": "fbs-61c63409a6cf14d0e0e4caa0c216efe8",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/61c63409a6cf14d0e0e4-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-005f2b95c364b81a452100b6231769f8",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/005f2b95c364b81a4521.jpg",
+   "sourceKey": "005f2b95c364b81a452100b6231769f8d08a5934385fd5ea0fe8099358b3d994",
+   "small": {
+    "id": "fbs-005f2b95c364b81a452100b6231769f8",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/005f2b95c364b81a4521-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-34b1a5d5299d02e06492f2e5146ef225",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/34b1a5d5299d02e06492.jpg",
+   "sourceKey": "34b1a5d5299d02e06492f2e5146ef225f63ac15728dbb324cd75187e05b1f755",
+   "small": {
+    "id": "fbs-34b1a5d5299d02e06492f2e5146ef225",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/34b1a5d5299d02e06492-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-65d0a483d64392e6ec44799bf3f1fa02",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/65d0a483d64392e6ec44.jpg",
+   "sourceKey": "65d0a483d64392e6ec44799bf3f1fa022e560fda52c17a98a705ca451c75308d",
+   "small": {
+    "id": "fbs-65d0a483d64392e6ec44799bf3f1fa02",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/65d0a483d64392e6ec44-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-c3e598953d1bf57d0725e863b5f8a79b",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/c3e598953d1bf57d0725.jpg",
+   "sourceKey": "c3e598953d1bf57d0725e863b5f8a79b4a77040cc084c0ef3ad7cb7469d7bfee",
+   "small": {
+    "id": "fbs-c3e598953d1bf57d0725e863b5f8a79b",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/c3e598953d1bf57d0725-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-29dd8451b809011bda430668946caf88",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/29dd8451b809011bda43.jpg",
+   "sourceKey": "29dd8451b809011bda430668946caf8863ee8ba4384d041b44ee446b10aed619",
+   "small": {
+    "id": "fbs-29dd8451b809011bda430668946caf88",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/29dd8451b809011bda43-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-fcdfbe6b04f891ea14005b8590f3699f",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/fcdfbe6b04f891ea1400.jpg",
+   "sourceKey": "fcdfbe6b04f891ea14005b8590f3699f688857c3219fbf50e6d31871cf37eeeb",
+   "small": {
+    "id": "fbs-fcdfbe6b04f891ea14005b8590f3699f",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/fcdfbe6b04f891ea1400-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-70b906250b4052af258e61e3876e5769",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/70b906250b4052af258e.jpg",
+   "sourceKey": "70b906250b4052af258e61e3876e5769e9653ff0c970b41d74380feac8342ec7",
+   "small": {
+    "id": "fbs-70b906250b4052af258e61e3876e5769",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/70b906250b4052af258e-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-b325269d368d3899f88baf3351d809a2",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/b325269d368d3899f88b.jpg",
+   "sourceKey": "b325269d368d3899f88baf3351d809a2fed2d7105342c5cbdda9168c4c72daf1",
+   "small": {
+    "id": "fbs-b325269d368d3899f88baf3351d809a2",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/b325269d368d3899f88b-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-5013e6db72b8446856e8287687a303ad",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/5013e6db72b8446856e8.jpg",
+   "sourceKey": "5013e6db72b8446856e8287687a303adba10ccd6a103ccef7f1ac9f43ca10986",
+   "small": {
+    "id": "fbs-5013e6db72b8446856e8287687a303ad",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/5013e6db72b8446856e8-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-12c90e89f40bfdc947430545ed86c22f",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/12c90e89f40bfdc94743.jpg",
+   "sourceKey": "12c90e89f40bfdc947430545ed86c22fc52ef6fe93030c9018e5b853f46975a2",
+   "small": {
+    "id": "fbs-12c90e89f40bfdc947430545ed86c22f",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/12c90e89f40bfdc94743-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-7181f01827e0a76287be4eb01143c85b",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/7181f01827e0a76287be.jpg",
+   "sourceKey": "7181f01827e0a76287be4eb01143c85b7ce279b59e19957dbbfc484e8e057844",
+   "small": {
+    "id": "fbs-7181f01827e0a76287be4eb01143c85b",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/7181f01827e0a76287be-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-2112fcfa5092088a809f6daeb892182d",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/2112fcfa5092088a809f.jpg",
+   "sourceKey": "2112fcfa5092088a809f6daeb892182d2e37ff09e3aa831f8d3be5d95c3f8d12",
+   "small": {
+    "id": "fbs-2112fcfa5092088a809f6daeb892182d",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/2112fcfa5092088a809f-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-0e98b5e8e32ac0bc210c81bbdf428e13",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/0e98b5e8e32ac0bc210c.jpg",
+   "sourceKey": "0e98b5e8e32ac0bc210c81bbdf428e1312d3f7c8c29bd9faa100a940acc6586e",
+   "small": {
+    "id": "fbs-0e98b5e8e32ac0bc210c81bbdf428e13",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/0e98b5e8e32ac0bc210c-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-caeabba155502d4f9004b7a0e7bd81f4",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/caeabba155502d4f9004.jpg",
+   "sourceKey": "caeabba155502d4f9004b7a0e7bd81f47debf07bd4f738ad967dfbc2895db8bf",
+   "small": {
+    "id": "fbs-caeabba155502d4f9004b7a0e7bd81f4",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/caeabba155502d4f9004-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-061d63e36f81669e2d9139c7c975cb50",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/061d63e36f81669e2d91.jpg",
+   "sourceKey": "061d63e36f81669e2d9139c7c975cb500096fd37df4f7bbd9d298d3c33a6bdf5",
+   "small": {
+    "id": "fbs-061d63e36f81669e2d9139c7c975cb50",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/061d63e36f81669e2d91-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-7b347b862a7456b8259b6cec9b6abf0d",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/7b347b862a7456b8259b.jpg",
+   "sourceKey": "7b347b862a7456b8259b6cec9b6abf0d5d6385490099d77db3cc090fa0deadca",
+   "small": {
+    "id": "fbs-7b347b862a7456b8259b6cec9b6abf0d",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/7b347b862a7456b8259b-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-44c850b663ab1bba9ad2fa5508cc08a8",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/44c850b663ab1bba9ad2.jpg",
+   "sourceKey": "44c850b663ab1bba9ad2fa5508cc08a8144952b8d1dd4fa73e13edbfac65f8a6",
+   "small": {
+    "id": "fbs-44c850b663ab1bba9ad2fa5508cc08a8",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/44c850b663ab1bba9ad2-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-a1e7980e5a8ee1623fee54e24fdc4677",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/a1e7980e5a8ee1623fee.jpg",
+   "sourceKey": "a1e7980e5a8ee1623fee54e24fdc46776dab8ebb12d8d0a0fa8675eecd85a901",
+   "small": {
+    "id": "fbs-a1e7980e5a8ee1623fee54e24fdc4677",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/a1e7980e5a8ee1623fee-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-06aefac0aa7ee35fcb897eb0b2c9abfa",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/06aefac0aa7ee35fcb89.jpg",
+   "sourceKey": "06aefac0aa7ee35fcb897eb0b2c9abfa009583562dbf02b1125bfb67544fca85",
+   "small": {
+    "id": "fbs-06aefac0aa7ee35fcb897eb0b2c9abfa",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/06aefac0aa7ee35fcb89-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-508a8ebf68e6a6355d8671ee44739b7e",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/508a8ebf68e6a6355d86.jpg",
+   "sourceKey": "508a8ebf68e6a6355d8671ee44739b7e7771afd3e3908a16b60f10ca90e05037",
+   "small": {
+    "id": "fbs-508a8ebf68e6a6355d8671ee44739b7e",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/508a8ebf68e6a6355d86-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-06eb1e90fad636544ea60ba3146e4350",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/06eb1e90fad636544ea6.jpg",
+   "sourceKey": "06eb1e90fad636544ea60ba3146e43500841c74a15c1eb6b25daf6c60dce27f8",
+   "small": {
+    "id": "fbs-06eb1e90fad636544ea60ba3146e4350",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/06eb1e90fad636544ea6-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-34846141243596fceba869bdb441ff4e",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/34846141243596fceba8.jpg",
+   "sourceKey": "34846141243596fceba869bdb441ff4e5d46dc091a5877d7d7bd428bf14d362e",
+   "small": {
+    "id": "fbs-34846141243596fceba869bdb441ff4e",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/34846141243596fceba8-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-21267698ceaec8bf7bcafd4e006adcec",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/21267698ceaec8bf7bca.jpg",
+   "sourceKey": "21267698ceaec8bf7bcafd4e006adcec7e64a3685b0d27c9ba859a72388c21ca",
+   "small": {
+    "id": "fbs-21267698ceaec8bf7bcafd4e006adcec",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/21267698ceaec8bf7bca-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-51a5f388425d0f5ccf3c25b2252ead83",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/51a5f388425d0f5ccf3c.jpg",
+   "sourceKey": "51a5f388425d0f5ccf3c25b2252ead8325d3a28656d0a9aca004a381ad5ab28f",
+   "small": {
+    "id": "fbs-51a5f388425d0f5ccf3c25b2252ead83",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/51a5f388425d0f5ccf3c-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-b847cf6b6ecc19bd06385caf9f7cd18f",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/b847cf6b6ecc19bd0638.jpg",
+   "sourceKey": "b847cf6b6ecc19bd06385caf9f7cd18f9b29b636d27203497cfeb95b9f6ac9d3",
+   "small": {
+    "id": "fbs-b847cf6b6ecc19bd06385caf9f7cd18f",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/b847cf6b6ecc19bd0638-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-a1fa97dab4fd3fe54b361d9177d482ec",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/a1fa97dab4fd3fe54b36.jpg",
+   "sourceKey": "a1fa97dab4fd3fe54b361d9177d482ec4f9b8516ad12a33b0c5c2443f5551112",
+   "small": {
+    "id": "fbs-a1fa97dab4fd3fe54b361d9177d482ec",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/a1fa97dab4fd3fe54b36-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-a1e741b0a8f91d470551db2813d99673",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/a1e741b0a8f91d470551.jpg",
+   "sourceKey": "a1e741b0a8f91d470551db2813d99673bfbb81ba1670a425d6eac0d6a71caca0",
+   "small": {
+    "id": "fbs-a1e741b0a8f91d470551db2813d99673",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/a1e741b0a8f91d470551-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-0983c4ea0f3a5443be060a475cfe214e",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/0983c4ea0f3a5443be06.jpg",
+   "sourceKey": "0983c4ea0f3a5443be060a475cfe214eec7f6b9fb281e855de54a964a457d4ee",
+   "small": {
+    "id": "fbs-0983c4ea0f3a5443be060a475cfe214e",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/0983c4ea0f3a5443be06-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-a3ae2251cc2cd08006fee68ec8af7a0d",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/a3ae2251cc2cd08006fe.jpg",
+   "sourceKey": "a3ae2251cc2cd08006fee68ec8af7a0d88c5acc8dbe792eb3d62990f699c2167",
+   "small": {
+    "id": "fbs-a3ae2251cc2cd08006fee68ec8af7a0d",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/a3ae2251cc2cd08006fe-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-773853f5306ac40442e50eb7167e3234",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/773853f5306ac40442e5.jpg",
+   "sourceKey": "773853f5306ac40442e50eb7167e3234f5a3c43f89090eb51359a617d6c6e3f0",
+   "small": {
+    "id": "fbs-773853f5306ac40442e50eb7167e3234",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/773853f5306ac40442e5-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-fbb05d5059d03917c5dd757c7b2557c7",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/fbb05d5059d03917c5dd.jpg",
+   "sourceKey": "fbb05d5059d03917c5dd757c7b2557c7641e9eb0d6d7b646ad38a7e915507c16",
+   "small": {
+    "id": "fbs-fbb05d5059d03917c5dd757c7b2557c7",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/fbb05d5059d03917c5dd-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-df1b3bbff052f5b20da39cf3f3f6f7a4",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/df1b3bbff052f5b20da3.jpg",
+   "sourceKey": "df1b3bbff052f5b20da39cf3f3f6f7a4a696d5114e950037e916e84a276f3bba",
+   "small": {
+    "id": "fbs-df1b3bbff052f5b20da39cf3f3f6f7a4",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/df1b3bbff052f5b20da3-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-947d9c9a96822b2adafc2ae31f1347e7",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/947d9c9a96822b2adafc.jpg",
+   "sourceKey": "947d9c9a96822b2adafc2ae31f1347e79ac6ee38a1a780801330ee4dbd4d5480",
+   "small": {
+    "id": "fbs-947d9c9a96822b2adafc2ae31f1347e7",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/947d9c9a96822b2adafc-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-06c1047b3e7cb6d5ac651afa4f751577",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/06c1047b3e7cb6d5ac65.jpg",
+   "sourceKey": "06c1047b3e7cb6d5ac651afa4f751577ad08a5fadb42d6f1392587722b6d784b",
+   "small": {
+    "id": "fbs-06c1047b3e7cb6d5ac651afa4f751577",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/06c1047b3e7cb6d5ac65-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-8f164b16e0ab7b8b678b5eff26517a3c",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/8f164b16e0ab7b8b678b.jpg",
+   "sourceKey": "8f164b16e0ab7b8b678b5eff26517a3c577e43972c257cb85aa1e2760c6db0e6",
+   "small": {
+    "id": "fbs-8f164b16e0ab7b8b678b5eff26517a3c",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/8f164b16e0ab7b8b678b-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-8cfc8efe3fc7d03fd0012945ed6b082e",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/8cfc8efe3fc7d03fd001.jpg",
+   "sourceKey": "8cfc8efe3fc7d03fd0012945ed6b082ed19147a319519c035a7420a4b8b772f3",
+   "small": {
+    "id": "fbs-8cfc8efe3fc7d03fd0012945ed6b082e",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/8cfc8efe3fc7d03fd001-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-4bd559354f590827265b1316066b6366",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/4bd559354f590827265b.jpg",
+   "sourceKey": "4bd559354f590827265b1316066b6366eeed1c14c2f59255c18d75fe913ccbab",
+   "small": {
+    "id": "fbs-4bd559354f590827265b1316066b6366",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/4bd559354f590827265b-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-0f9cac9743a668c630192511edd11fd9",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/0f9cac9743a668c63019.jpg",
+   "sourceKey": "0f9cac9743a668c630192511edd11fd9d6bd58dff84960241d16a697f5495b39",
+   "small": {
+    "id": "fbs-0f9cac9743a668c630192511edd11fd9",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/0f9cac9743a668c63019-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-feb7b48efad38a061b9c35014b92fbf9",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/feb7b48efad38a061b9c.jpg",
+   "sourceKey": "feb7b48efad38a061b9c35014b92fbf9c69f37ee78cdd3dd179ee7926c6975ee",
+   "small": {
+    "id": "fbs-feb7b48efad38a061b9c35014b92fbf9",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/feb7b48efad38a061b9c-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-b3258fb68e0125136b07eb45b16856fe",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/b3258fb68e0125136b07.jpg",
+   "sourceKey": "b3258fb68e0125136b07eb45b16856fe84dba3b5d8268b4daafe2efcc9f4e135",
+   "small": {
+    "id": "fbs-b3258fb68e0125136b07eb45b16856fe",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/b3258fb68e0125136b07-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-e464c96a8b4ce6645f63929ae05245b1",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/e464c96a8b4ce6645f63.jpg",
+   "sourceKey": "e464c96a8b4ce6645f63929ae05245b120f89b33b0e0a6fd15de1fd14716d213",
+   "small": {
+    "id": "fbs-e464c96a8b4ce6645f63929ae05245b1",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/e464c96a8b4ce6645f63-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-f33053a4eac577279f202f25e93ec5df",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/f33053a4eac577279f20.jpg",
+   "sourceKey": "f33053a4eac577279f202f25e93ec5dfef7221c9c6a0aba86bd6fbc219be0fad",
+   "small": {
+    "id": "fbs-f33053a4eac577279f202f25e93ec5df",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/f33053a4eac577279f20-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-f2ecd3558f74af24db04892332e4fbcb",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/f2ecd3558f74af24db04.jpg",
+   "sourceKey": "f2ecd3558f74af24db04892332e4fbcb526805d04506b00b1677c0b0519a5a26",
+   "small": {
+    "id": "fbs-f2ecd3558f74af24db04892332e4fbcb",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/f2ecd3558f74af24db04-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-be55868d00f16e2e8f340804be4d6ae8",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/be55868d00f16e2e8f34.jpg",
+   "sourceKey": "be55868d00f16e2e8f340804be4d6ae896475e2bdf03c46cf486b75a70b6973e",
+   "small": {
+    "id": "fbs-be55868d00f16e2e8f340804be4d6ae8",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/be55868d00f16e2e8f34-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-506d83c69dd1b7e608e244dc94d99533",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/506d83c69dd1b7e608e2.jpg",
+   "sourceKey": "506d83c69dd1b7e608e244dc94d99533b89659fe73e9c64aeeb1f683da945864",
+   "small": {
+    "id": "fbs-506d83c69dd1b7e608e244dc94d99533",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/506d83c69dd1b7e608e2-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-5c78a0fe966a508244fef3e37879c429",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/5c78a0fe966a508244fe.jpg",
+   "sourceKey": "5c78a0fe966a508244fef3e37879c4299888badd52cb9828e52a00391331bceb",
+   "small": {
+    "id": "fbs-5c78a0fe966a508244fef3e37879c429",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/5c78a0fe966a508244fe-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-8accac3af42ce138f319438f2c3c967d",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/8accac3af42ce138f319.jpg",
+   "sourceKey": "8accac3af42ce138f319438f2c3c967d07f2834f7e2b570a0812bc40dc32114e",
+   "small": {
+    "id": "fbs-8accac3af42ce138f319438f2c3c967d",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/8accac3af42ce138f319-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
+   "who": "all"
+  },
+  {
+   "id": "fbm-1c5ae8270b2da5e65c81effd1f9099b6",
+   "path": "gallery/fb-93e2f167a23e26dc053b1005/1c5ae8270b2da5e65c81.jpg",
+   "sourceKey": "1c5ae8270b2da5e65c81effd1f9099b63630b1826b63b560c523a84cd649832d",
+   "small": {
+    "id": "fbs-1c5ae8270b2da5e65c81effd1f9099b6",
+    "path": "gallery/fb-93e2f167a23e26dc053b1005/1c5ae8270b2da5e65c81-s.jpg"
+   },
+   "text": "سالياني امتحان 2025-26 جا نتيجا",
+   "altText": "Annual examination results 2025-26",
+   "in": "f-4813e8974711",
    "who": "all"
   }
  ],
@@ -995,6 +2104,12 @@
    "id": "f-4813e8974711",
    "kind": "gallery",
    "name": "سالياني امتحان 2025-26 جو نتيجو پڌرو ڪرڻ جي تقريب",
+   "parent": ""
+  },
+  {
+   "id": "fb-b4de1b8469051aa7f64dc4c5",
+   "kind": "gallery",
+   "name": "اسڪول کي ايليمينٽري درجو مليو",
    "parent": ""
   }
  ],
